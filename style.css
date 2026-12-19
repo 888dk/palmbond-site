@@ -1,4 +1,4 @@
-/* Palmbond site v6. Follows Palmbond Brand Guidelines v3 (Dec 19, 2026). Dark by default, light when the device prefers light. */
+/* Palmbond site v7. Follows Palmbond Brand Guidelines v3 (Dec 19, 2026). Dark by default, light when the device prefers light. */
 @font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:600;font-display:swap;src:url("fonts/cormorant-garamond-latin-600-italic.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/noto-serif-display-latin-500-normal.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/noto-serif-display-latin-600-normal.woff2") format("woff2")}
@@ -44,7 +44,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.btn:focus-visible{ou
 header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;min-height:64px}
 .brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:var(--text);font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:28px;line-height:1}
-.brand img{width:36px;height:36px;border-radius:9px}
+.brand img{width:36px;height:36px;display:block}
 nav{display:flex;flex-wrap:wrap;gap:var(--s1)}
 nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;color:var(--text-2);font-weight:600;font-size:14px}
 nav a:hover{color:var(--text)}
@@ -114,7 +114,7 @@ section.alt{background:var(--surface-2)}
 /* Sample reading */
 .sample{display:grid;grid-template-columns:1fr;gap:var(--s4)}
 @media (min-width:900px){.sample{grid-template-columns:.9fr 1.1fr}}
-.signature{background:linear-gradient(180deg,rgba(12,36,38,0) 28%,rgba(12,36,38,.9) 48%,#0C2426 62%),url("img/palm-signature.jpg") center top/100% auto no-repeat,#0C2426;padding-top:min(62%,340px)!important;color:#F3E8DA;border:1px solid rgba(185,198,194,.22);border-radius:var(--radius);padding:var(--s5)}
+.signature{background:linear-gradient(180deg,rgba(12,36,38,0) 28%,rgba(12,36,38,.9) 48%,#0C2426 62%),url("img/signature-air.jpg") center top/100% auto no-repeat,#0C2426;padding-top:min(62%,340px)!important;color:#F3E8DA;border:1px solid rgba(185,198,194,.22);border-radius:var(--radius);padding:var(--s5)}
 .signature .label{text-transform:uppercase;letter-spacing:.18em;font-size:13px;color:#B9C6C2;margin-bottom:var(--s2)}
 .signature h3{color:#F3E8DA;font-size:clamp(26px,3vw,32px);font-weight:500}
 .signature .el{color:#E5B67C;font-weight:600;margin-bottom:var(--s3)}
@@ -154,3 +154,11 @@ footer{border-top:1px solid var(--border);margin-top:var(--s7);padding:var(--s5)
 footer a{color:var(--text-2)}
 footer .links{display:flex;flex-wrap:wrap;gap:0 var(--s1);margin-bottom:var(--s3)}
 footer .links a{display:inline-flex;align-items:center;min-height:44px;padding-right:var(--s3)}
+
+/* Element art strip under the sample Palm Signature */
+.elements{margin-top:var(--s3)}
+.elements .small{margin-bottom:var(--s2)}
+.elements ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2)}
+.elements li{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.elements img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.elements span{position:absolute;left:0;right:0;bottom:0;padding:6px 8px;font-size:13px;font-weight:600;color:#F3E8DA;background:linear-gradient(0deg,rgba(17,39,43,.9),rgba(17,39,43,0))}
