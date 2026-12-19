@@ -1,0 +1,49 @@
+/* Palmbond site v1. Henna and Sand. */
+:root{--sand:#FBF6EE;--clay:#F1E4D3;--clay2:#E8D5BF;--henna:#8C3B2A;--gold:#C9893B;--ink:#2B1D16;--muted:#6E5A4D;--line:#D9C3A8;--espresso:#2B1D16;--cream:#F5EADC}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.brand{font-family:"Fraunces",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2;color:var(--ink)}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:.2em 0 .4em}
+h2{font-size:1.6rem;margin:2.2em 0 .5em;color:var(--henna)}
+h3{font-size:1.15rem;margin:1.4em 0 .3em}
+a{color:var(--henna)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px}
+header.top{border-bottom:1px solid var(--line);background:var(--sand)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:1.4rem;color:var(--henna);text-decoration:none}
+.brand svg{width:34px;height:34px}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:700;font-size:.95rem}
+nav a:first-child{margin-left:0}
+nav a[aria-current]{color:var(--henna)}
+.hero{padding:56px 0 40px;text-align:center}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:620px;margin:0 auto 26px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:var(--gold)}
+.hero-mark{width:150px;height:150px;margin:0 auto 10px;display:block}
+.badges{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.badge{display:inline-block;padding:12px 20px;border-radius:14px;background:var(--espresso);color:var(--cream);font-weight:700;font-size:.95rem}
+.badge small{display:block;font-weight:400;opacity:.8;font-size:.75rem}
+.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:20px 0}
+.card{background:var(--clay);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin-top:0;color:var(--henna)}
+.card p{margin:.2em 0 0;color:var(--ink)}
+.band{background:var(--clay);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:36px 0;margin:40px 0}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps li{counter-increment:s;background:var(--sand);border:1px solid var(--line);border-radius:18px;padding:18px}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--henna);color:#fff;font-weight:700;margin-bottom:8px}
+.free{border:2px solid var(--gold)}
+.legal h2{font-size:1.35rem}
+.legal li{margin:.3em 0}
+.legal table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95rem}
+.legal th,.legal td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.legal th{background:var(--clay)}
+details{background:var(--clay);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p,details ul,details ol{margin:.6em 0 0}
+.fill{background:#FFE08A;color:#2B1D16;padding:0 4px;border-radius:4px;font-weight:700}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+footer a{color:var(--muted)}
+footer .links a{margin-right:16px}
+@media (max-width:560px){nav a{margin-left:12px}body{font-size:16px}}
