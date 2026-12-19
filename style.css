@@ -1,4 +1,4 @@
-/* Palmbond site v5. Follows Palmbond Brand Guidelines v3 (Dec 19, 2026). Dark by default, light when the device prefers light. */
+/* Palmbond site v6. Follows Palmbond Brand Guidelines v3 (Dec 19, 2026). Dark by default, light when the device prefers light. */
 @font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:600;font-display:swap;src:url("fonts/cormorant-garamond-latin-600-italic.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/noto-serif-display-latin-500-normal.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/noto-serif-display-latin-600-normal.woff2") format("woff2")}
@@ -59,23 +59,20 @@ nav a[aria-current]{color:var(--text);box-shadow:inset 0 -2px 0 var(--accent-lin
 .actions{display:flex;flex-wrap:wrap;gap:var(--s3);align-items:center;margin:var(--s4) 0 var(--s2)}
 .small{font-size:14px;color:var(--text-2)}
 
-/* Hero. Image slots: img/hero.jpg (1536 x 1024 or wider) and img/hero-mobile.jpg (1024 x 1536). The hero stays dark in both themes. */
+/* Hero: img/hero.jpg on wider screens, img/hero-mobile.jpg above the text on phones. Stays dark in both themes. */
 .hero{position:relative;color:var(--ivory);background:linear-gradient(90deg,rgba(17,39,43,.95) 0%,rgba(17,39,43,.78) 40%,rgba(17,39,43,.25) 100%),linear-gradient(0deg,rgba(17,39,43,.9) 0%,rgba(17,39,43,0) 40%),url("img/hero.jpg") center/cover no-repeat,radial-gradient(ellipse at 80% 25%,rgba(212,122,101,.28),transparent 55%),radial-gradient(ellipse at 15% 85%,rgba(113,141,135,.35),transparent 60%),#11272B}
-@media (max-width:767px){.hero{background:linear-gradient(0deg,rgba(17,39,43,.96) 0%,rgba(17,39,43,.75) 55%,rgba(17,39,43,.35) 100%),url("img/hero-mobile.jpg") center top/cover no-repeat,radial-gradient(ellipse at 70% 15%,rgba(212,122,101,.28),transparent 55%),#11272B}}
+.hero-art{display:none}
 .hero .wrap{display:grid;grid-template-columns:1fr;gap:var(--s6);align-items:center;padding-top:var(--s7);padding-bottom:var(--s7)}
-@media (min-width:900px){.hero .wrap{grid-template-columns:1.2fr .8fr;min-height:640px}}
+@media (min-width:768px){.hero .wrap{min-height:min(82vh,720px)}.hero .wrap>div{max-width:560px}}
 .hero h1,.hero .wordmark{color:#F3E8DA}
 .hero p.lead{color:#B9C6C2;font-size:18px;max-width:540px}
 .hero .small{color:#B9C6C2}
 .hero .btn-primary{background:#D47A65;color:#18292C}
 .hero .btn-secondary{color:#F3E8DA;border-color:#B9C6C2}
+@media (max-width:767px){.hero{background:#11272B}.hero-art{display:block;aspect-ratio:4/5;max-height:70vh;width:100%;background:linear-gradient(0deg,#11272B 0%,rgba(17,39,43,0) 35%),url("img/hero-mobile.jpg") center 72%/cover no-repeat,#11272B}.hero .wrap{padding-top:0;margin-top:calc(-1 * var(--s6));position:relative}}
 .wordmark{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(48px,9vw,80px);line-height:1;margin:0}
 .swoosh{display:block;width:180px;height:12px;margin:2px 0 var(--s4) 24px;border-bottom:2px solid #E5B67C;border-radius:0 0 50% 50%/0 0 100% 100%}
 .eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:13px;font-weight:600;color:#B9C6C2;margin-bottom:var(--s3)}
-/* Phone frame for a real app screenshot: img/screenshot-home.png (1290 x 2796 or similar). */
-.phone{position:relative;justify-self:center;width:min(300px,78vw);aspect-ratio:9/19.5;border-radius:44px;border:2px solid rgba(243,232,218,.35);background:#20282A;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.phone .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:var(--s4);color:#B9C6C2;font-size:14px;border:1px dashed rgba(185,198,194,.4);border-radius:42px}
 
 /* Sections */
 section.block{padding:var(--s7) 0}
@@ -83,13 +80,13 @@ section.alt{background:var(--surface-2)}
 .section-head{max-width:680px;margin-bottom:var(--s5)}
 .section-head p{color:var(--text-2)}
 
-/* One-tap tiles. Image slots: img/tile-love.jpg, tile-money, tile-career, tile-health, tile-personality, tile-life, tile-hands (1024 x 1024). */
+/* One-tap tiles: img/tile-*.jpg with img/icon-*.png */
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s3)}
 @media (min-width:900px){.tiles{grid-template-columns:repeat(3,1fr)}}
 .tile{position:relative;aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);display:flex;align-items:flex-end;padding:var(--s3);background-size:cover;background-position:center}
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,39,43,.88) 0%,rgba(17,39,43,0) 65%)}
 .tile span{position:relative;z-index:1;display:flex;align-items:center;gap:var(--s2);color:#F3E8DA;font:600 16px/1.2 var(--sans)}
-.tile svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.tile img{width:28px;height:28px;flex:none}
 .t-love{background-image:url("img/tile-love.jpg"),linear-gradient(150deg,#6E3A33,#20282A)}
 .t-money{background-image:url("img/tile-money.jpg"),linear-gradient(150deg,#6B5536,#20282A)}
 .t-career{background-image:url("img/tile-career.jpg"),linear-gradient(150deg,#3F5E5A,#20282A)}
@@ -117,7 +114,7 @@ section.alt{background:var(--surface-2)}
 /* Sample reading */
 .sample{display:grid;grid-template-columns:1fr;gap:var(--s4)}
 @media (min-width:900px){.sample{grid-template-columns:.9fr 1.1fr}}
-.signature{background:var(--charcoal);color:#F3E8DA;border:1px solid rgba(185,198,194,.22);border-radius:var(--radius);padding:var(--s5)}
+.signature{background:linear-gradient(180deg,rgba(12,36,38,0) 28%,rgba(12,36,38,.9) 48%,#0C2426 62%),url("img/palm-signature.jpg") center top/100% auto no-repeat,#0C2426;padding-top:min(62%,340px)!important;color:#F3E8DA;border:1px solid rgba(185,198,194,.22);border-radius:var(--radius);padding:var(--s5)}
 .signature .label{text-transform:uppercase;letter-spacing:.18em;font-size:13px;color:#B9C6C2;margin-bottom:var(--s2)}
 .signature h3{color:#F3E8DA;font-size:clamp(26px,3vw,32px);font-weight:500}
 .signature .el{color:#E5B67C;font-weight:600;margin-bottom:var(--s3)}
