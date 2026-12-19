@@ -4,68 +4,136 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Palmbond: your palm, read from your own photos</title>
-<meta name="description" content="Palmbond maps the lines on your own hands from two photos and gives you a real free reading on love, money, career, wellbeing and personality. Coming soon to the App Store and Google Play.">
+<meta name="description" content="Palmbond maps the lines on your own hands from two photos and gives you a real free reading on love, money, career, health and energy, and personality. Coming soon to the App Store and Google Play.">
+<meta name="theme-color" content="#11272B" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F3E8DA" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Palmbond site v2. -->
+<!-- Palmbond site v5. Image slots: img/hero.jpg, img/hero-mobile.jpg, img/screenshot-home.png and img/tile-*.jpg (see style.css). -->
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html"><img src="favicon.svg" alt="" width="34" height="34">Palmbond</a>
-<nav><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<a class="brand" href="index.html" aria-label="Palmbond home"><img src="favicon.svg" alt="" width="36" height="36">Palmbond</a>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav>
 </div></header>
-<main>
-<section class="hero"><div class="wrap">
-<img class="hero-mark" src="favicon.svg" alt="">
-<div class="eyebrow">Palm reading, made personal</div>
-<h1>Your palms, read from your own photos</h1>
-<p class="lead">Take two photos. Palmbond maps the lines on your own hands and gives you a real free reading on love, money, career, wellbeing and personality. Go deeper whenever you want.</p>
-<div class="badges"><span class="badge"><small>Coming soon to the</small>App Store</span><span class="badge"><small>Coming soon to</small>Google Play</span></div>
-<p class="note">For entertainment and self-reflection.</p>
-</div></section>
-
-<section class="wrap">
-<h2>What makes Palmbond different</h2>
-<div class="grid">
-<div class="card"><h3>Both hands, guided camera</h3><p>A guide frame and a quick light check help you take clear photos of both palms. Your dominant hand shows who you are becoming; the other shows what you were born with.</p></div>
-<div class="card"><h3>Every line, mapped on your hand</h3><p>Your main lines are traced over your own photo while you read, so you can see which part of your hand each part of your reading refers to.</p></div>
-<div class="card"><h3>Your Palm Signature</h3><p>A one-of-a-kind summary card that sums up your hands in a few words. It comes from your own lines, not a template.</p></div>
-<div class="card free"><h3>A real free reading first</h3><p>No paywall before you see anything. Your free reading covers love, money, career, wellbeing and personality, one tap each.</p></div>
-<div class="card"><h3>Ask your palm</h3><p>Ask a question about your reading and get an answer grounded in your own lines.</p></div>
-<div class="card"><h3>See how your lines change</h3><p>Palm lines can shift over time. Rescan later and the Journal shows what changed since your last reading.</p></div>
-<div class="card"><h3>Palm Match</h3><p>Compare your palms with a partner, friend or family member, with their permission, and see where you fit and where you differ.</p></div>
-<div class="card"><h3>45 guides to read any palm</h3><p>A built-in library on lines, mounts, shapes and markings, drawn from the classic Western palmistry tradition and written in plain words.</p></div>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap">
+<div>
+<p class="wordmark">Palmbond</p>
+<span class="swoosh" aria-hidden="true"></span>
+<div class="eyebrow">Palm reading from your own photos</div>
+<h1 id="hero-title">There's a story in your hands.</h1>
+<p class="lead">Photograph both palms and meet your Palm Signature. Palmbond maps the lines it can see on your own hands and gives you a real free reading on love, money, career, health and energy, and personality.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#get">Start my free reading</a>
+<a class="btn btn-secondary" href="#sample">See a sample reading</a>
 </div>
-</section>
-
-<section class="band"><div class="wrap">
-<h2 style="margin-top:0">How it works</h2>
-<ol class="steps">
-<li><strong>Photograph both palms.</strong><br>Use the camera guide, or pick photos with your phone's own photo picker. Want to look first? Try the sample hand.</li>
-<li><strong>Get your free reading.</strong><br>See your palm map, your Palm Signature and short readings for love, money, career, wellbeing and personality.</li>
-<li><strong>Go deeper if you like.</strong><br>Unlock the Full Palm Reading, a Palm Match, or Palm Evolution for rescans every 3 months and a growing journal.</li>
-</ol>
+<p class="small">Free to start. No account needed. For entertainment and self-reflection.</p>
+</div>
+<figure class="phone" aria-label="Palmbond app screen">
+<div class="ph">App screenshot<br>goes here</div>
+<img src="img/screenshot-home.png" alt="The Palmbond home screen with one-tap reading sections" onerror="this.remove()">
+</figure>
 </div></section>
 
-<section class="wrap narrow">
-<h2>Private by design</h2>
+<section class="block" aria-labelledby="tiles-title"><div class="wrap">
+<div class="section-head">
+<h2 id="tiles-title">Every part of your reading, one tap away</h2>
+<p>Your free reading is organised into these sections. Tap any one to read it.</p>
+</div>
+<div class="tiles">
+<div class="tile t-love"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Love</span></div>
+<div class="tile t-money"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></svg>Money</span></div>
+<div class="tile t-career"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></svg>Career</span></div>
+<div class="tile t-health"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg>Health and Energy</span></div>
+<div class="tile t-personality"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Personality</span></div>
+<div class="tile t-life"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18l6-9 4 5 3-3 5 7"/><path d="M10 21c3-2 1-4 4-6"/></svg>Life Path</span></div>
+<div class="tile t-hands"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20c-2-1-3-3-3-6V9M4 12V6M7 11V4.5M10 11V5.5M10 12c0 4-1 6-3 8"/><path d="M17 20c2-1 3-3 3-6V9M20 12V6M17 11V4.5M14 11V5.5M14 12c0 4 1 6 3 8"/></svg>Both Hands</span></div>
+</div>
+</div></section>
+
+<section class="block alt" id="how" aria-labelledby="how-title"><div class="wrap">
+<div class="section-head">
+<h2 id="how-title">How capture works</h2>
+<p>Two photos, a few seconds each. Palmbond only reads what it can actually see.</p>
+</div>
+<ol class="steps">
+<li><strong>Agree first</strong>A short screen explains how your photos are used before anything is sent. You can still explore the palmistry guides if you'd rather not.</li>
+<li><strong>Photograph both palms</strong>A guide outline shows where to place each palm and tells you which hand to show, left or right. Or pick photos with your phone's own photo picker.</li>
+<li><strong>Quick quality check</strong>Palmbond checks light and focus before using a photo, and lets you retake it in one tap.</li>
+<li><strong>See your palm map</strong>Lines are traced on your own photo and marked by how clearly they show. Lines that aren't visible in the photo aren't drawn.</li>
+</ol>
+<div class="legend" aria-label="Palm map legend">
+<span><i aria-hidden="true"></i>Clear line</span>
+<span><i class="faint" aria-hidden="true"></i>Faint line</span>
+<span><i class="none" aria-hidden="true"></i>Not visible</span>
+</div>
+</div></section>
+
+<section class="block" id="sample" aria-labelledby="sample-title"><div class="wrap">
+<div class="section-head">
+<h2 id="sample-title">A sample reading</h2>
+<p>This is the sample hand built into the app, so you can see a full reading before you take a photo.</p>
+</div>
+<div class="sample">
+<div class="signature">
+<span class="tag">Sample Palm Signature</span>
+<div class="label">Your Palm Signature</div>
+<h3>Quiet Alchemist</h3>
+<div class="el">Element: Air</div>
 <ul>
-<li>Your palm photos are used once to create your reading and are never stored.</li>
-<li>Your readings are saved only on your device, and you can delete them any time.</li>
-<li>No account, no ads, no tracking across other apps.</li>
+<li>Curious</li>
+<li>Warm hearted</li>
+<li>Self made</li>
 </ul>
-<p>Read the full <a href="privacy.html">privacy policy</a>.</p>
+<blockquote>"You turn ideas into something real, and you do it your own way."</blockquote>
+</div>
+<div class="grid">
+<div class="card"><h3>Love</h3><p>The heart line curves up and ends under the index finger with a small branch rising from it. In palmistry that is the mark of someone who loves with hope and loyalty.</p></div>
+<div class="card"><h3>Career</h3><p>The fate line starts faint and grows stronger as it climbs toward the middle finger, read as a path you build yourself, with your strongest work still ahead.</p></div>
+<div class="card"><h3>Health and Energy</h3><p>A wide, sweeping life line with a sister line beside it is read as steady, renewable energy. This hand recharges through new ideas and good conversation.</p></div>
+<div class="card"><h3>Born and becoming</h3><p>The left hand, what you were born with, is dreamy and sensitive. The right hand, who you are becoming, adds structure and a clear sense of direction.</p></div>
+</div>
+</div>
+</div></section>
 
-<h2>Plans</h2>
-<p>Your first reading is free. Inside the app you can choose the Full Palm Reading (one-time), a Palm Match (one-time), or Palm Evolution, a yearly plan with a rescan every 3 months, unlimited Ask Your Palm questions and Palm Match included. Prices are shown in your local currency in the app before you buy, and purchases are handled by the App Store or Google Play.</p>
+<section class="block alt" id="pricing" aria-labelledby="pricing-title"><div class="wrap">
+<div class="section-head">
+<h2 id="pricing-title">Pricing</h2>
+<p>Your first reading is free and stays free. Pay only if you want to go deeper.</p>
+</div>
+<div class="plans">
+<div class="plan"><h3>Free reading</h3><div class="price">$0</div><div class="per">No account, no card</div><ul><li>Your palm map</li><li>Your Palm Signature</li><li>Short readings on love, money, career, health and energy, and personality</li><li>The sample reading and learning guides</li></ul></div>
+<div class="plan"><h3>Full Palm Reading</h3><div class="price">$9.99</div><div class="per">One-time purchase</div><ul><li>Every line in detail, including minor lines</li><li>Both hands compared</li><li>Deeper life areas</li><li>Your reading as a PDF report</li></ul></div>
+<div class="plan"><h3>Palm Match</h3><div class="price">$6.99</div><div class="per">One-time, per match</div><ul><li>Compare your palms with someone close</li><li>Where you fit and where you differ</li><li>Each person agrees to their own photos</li></ul></div>
+<div class="plan featured"><h3>Palm Evolution</h3><div class="price">$19.99</div><div class="per">Per year, renews automatically</div><ul><li>Everything in the Full Palm Reading, for every scan</li><li>A rescan every 3 months with what changed</li><li>Unlimited Ask Your Palm questions</li><li>Palm Match included</li></ul></div>
+</div>
+<p class="terms-note">Prices shown in US dollars; the app shows the price in your local currency before you buy. Purchases are made through the App Store or Google Play. Palm Evolution renews each year at the same price until you cancel. Cancel at least 24 hours before the renewal date in your App Store or Google Play account settings; deleting the app does not cancel it. See <a href="terms.html">Terms of use</a> and <a href="support.html#cancel">how to cancel</a>.</p>
+</div></section>
 
-<h2>For entertainment</h2>
-<p>Palmbond is written in the style of classic Western palmistry for entertainment and self-reflection. Readings are not facts or predictions, and nothing in the app is medical, psychological, legal or financial advice.</p>
+<section class="block" id="privacy" aria-labelledby="privacy-title"><div class="wrap">
+<div class="section-head">
+<h2 id="privacy-title">Private by design</h2>
+</div>
+<div class="grid">
+<div class="card"><h3>Photos used once</h3><p>Your palm photos are sent once to create your reading and are never stored by us.</p></div>
+<div class="card"><h3>Readings stay with you</h3><p>Readings are saved only on your device, and you can delete all of them from Settings at any time.</p></div>
+<div class="card"><h3>No account, no ads</h3><p>No sign-up, no ads and no tracking across other apps or websites.</p></div>
+</div>
+<p style="margin-top:24px">Read the full <a href="privacy.html">privacy policy</a>.</p>
+</div></section>
+
+<section class="block alt" id="get" aria-labelledby="get-title"><div class="wrap narrow">
+<h2 id="get-title">Start your free reading</h2>
+<p>Palmbond is coming soon to the App Store and Google Play. Your first reading will be free from day one.</p>
+<p class="small">Palmbond is for entertainment and self-reflection, in the style of classic Western palmistry. Readings are not facts or predictions, and nothing in the app is medical, psychological, legal or financial advice.</p>
 <p>Questions? Visit <a href="support.html">Support</a>.</p>
-</section>
+</div></section>
 </main>
 <footer><div class="wrap">
-<p class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="support.html#delete">Delete your data</a></p>
+<p class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="support.html">Support</a><a href="support.html#delete">Delete your data</a></p>
 <p>Palmbond is for entertainment and self-reflection. Readings are not facts, predictions or advice of any kind.</p>
 <p>&copy; 2026 Clayton Wilcox International LLC. Apple and the App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</p>
 <p>Sister app: <a href="https://kindredstars.app">Kindred Stars</a>, birth chart and Chinese zodiac compatibility.</p>
