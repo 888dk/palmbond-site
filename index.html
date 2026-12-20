@@ -3,231 +3,291 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Palmbond: your palm, read from your own photos</title>
-<meta name="description" content="Palmbond maps the lines on your own hands from two photos and gives you a real free reading on love, money, career, health and energy, and personality. Coming soon to the App Store and Google Play.">
-<meta name="theme-color" content="#11272B" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F3E8DA" media="(prefers-color-scheme: light)">
-<meta name="color-scheme" content="dark light">
+<title>Palmbond: palm reading from your own photos</title>
+<meta name="description" content="Photograph both palms and meet your Palm Signature. Palmbond maps the lines it can see on your own hands and gives you a real free reading. Coming soon to the App Store and Google Play.">
+<meta name="theme-color" content="#11272B">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=13">
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
-<!-- Palmbond site v7. Images in . -->
+<body class="home">
+<!-- Palmbond site v13 -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="index.html" aria-label="Palmbond home"><picture><source srcset="logo-mark-light.png" media="(prefers-color-scheme: light)"><img src="logo-mark.png" alt="" width="36" height="36"></picture>Palmbond</a>
-<nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav>
+<a class="brand" href="index.html" aria-label="Palmbond home"><img src="logo-mark.png" alt="" width="34" height="34">Palmbond</a>
+<nav aria-label="Main"><a href="#how">How It Works</a><a href="#sample">Sample Reading</a><a href="#pricing">Pricing</a><a href="support.html">Support</a></nav>
 </div></header>
 <main id="main">
-<section class="hero" aria-labelledby="hero-title"><div class="hero-art" aria-hidden="true"></div><div class="wrap">
-<div>
+
+<section class="hero" aria-labelledby="hero-title"><div class="hero-art" aria-hidden="true"></div><div class="wrap"><div class="hero-copy">
 <p class="wordmark">Palmbond</p>
 <span class="swoosh" aria-hidden="true"></span>
-<div class="eyebrow">Palm reading from your own photos</div>
+<div class="eyebrow" style="color:#B9C6C2">Palm reading from your own photos</div>
 <h1 id="hero-title">Your future is in your hands.</h1>
 <p class="lead">Photograph both palms and meet your Palm Signature. Palmbond maps the lines it can see on your own hands and gives you a real free reading on love, money, career, health and energy, and personality.</p>
 <div class="actions">
 <a class="btn btn-primary" href="#get">Start my free reading</a>
-<a class="btn btn-secondary" href="#sample">See a sample reading</a>
+<a class="btn btn-secondary" href="#sample" style="color:#F3E8D7;border-color:#B9C6C2">See a sample reading</a>
 </div>
 <p class="small">Free to start. No account needed. For entertainment and self-reflection.</p>
+</div></div></section>
+
+<section class="block sec-ivory" id="how" aria-labelledby="how-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">How it works</div>
+<h2 id="how-title">Two photos. One palm map. Your reading.</h2>
+<p>Palmbond reads only what your photos actually show, and tells you how clearly each line came through.</p>
+</div>
+<div class="how-grid">
+<ol class="steps">
+<li><div><strong>Agree first</strong><span>A short screen explains how your photos are used before anything is sent. No account needed.</span></div></li>
+<li><div><strong>Photograph both palms</strong><span>A guide outline tells you which hand to show. Or pick photos with your phone's own photo picker.</span></div></li>
+<li><div><strong>Quick quality check</strong><span>Palmbond checks light and focus before using a photo, and lets you retake it in one tap.</span></div></li>
+<li><div><strong>See your palm map and reading</strong><span>Lines are traced on your own photo: solid when clear, dashed when faint, and left out when they can't be seen.</span></div></li>
+</ol>
+<div>
+<div class="screens">
+<figure><img src="screen-agree.jpg" alt="Palmbond app: the Before your first reading screen explaining how photos are used, with I agree and Not now buttons" width="540" height="1095" loading="lazy"><figcaption>Agree first</figcaption></figure>
+<figure><img src="screen-photo-check.jpg" alt="Palmbond app: a palm photo with a light check message and Retake and Next buttons" width="540" height="1095" loading="lazy"><figcaption>Photo check</figcaption></figure>
+<figure><img src="screen-palm-map.jpg" alt="Palmbond app: Your palm map, with lines traced on the photo and a clear, faint and not drawn key" width="540" height="1095" loading="lazy"><figcaption>Your palm map</figcaption></figure>
+</div>
+<p class="screens-note">Screens from the current Palmbond app, shown with the built-in sample hand.</p>
+</div>
 </div>
 </div></section>
 
-<section class="block" aria-labelledby="tiles-title"><div class="wrap">
+<section class="block sec-dark" id="sample" aria-labelledby="sample-title"><div class="wrap">
 <div class="section-head">
+<div class="eyebrow">Sample reading</div>
+<h2 id="sample-title">See your palm map</h2>
+<p>This is the sample hand built into the app. Point at a line in the key to spot it on the palm.</p>
+</div>
+<div class="palmmap">
+<figure class="palmmap-art">
+<svg class="palm-svg" viewBox="0 0 1080 1260" role="img" aria-labelledby="pm-title pm-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="pm-title">Sample palm map</title>
+<desc id="pm-desc">An open palm with lines traced over creases visible in the photo: a clear heart line in coral and a clear life line in cream, drawn solid, and a short, faint head line in gold, drawn dashed. No fate line could be followed, so none is drawn.</desc>
+<image href="palm-map.jpg" x="0" y="0" width="1080" height="1260"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g class="ln ln-life"><path d="M385 688 C395 693 430 709 444 720 C458 731 460 741 467 752 C474 763 478 773 484 784 C490 795 498 805 502 816 C506 827 508 837 511 848 C514 859 519 869 523 880 C527 891 530 901 533 912 C536 923 536 932 539 944 C542 956 548 971 550 984 C552 997 554 1011 554 1024 C554 1037 552 1051 550 1064 C548 1077 543 1092 542 1104 C541 1116 545 1131 546 1136" stroke="#11272B" stroke-opacity=".5" stroke-width="13"/><path d="M385 688 C395 693 430 709 444 720 C458 731 460 741 467 752 C474 763 478 773 484 784 C490 795 498 805 502 816 C506 827 508 837 511 848 C514 859 519 869 523 880 C527 891 530 901 533 912 C536 923 536 932 539 944 C542 956 548 971 550 984 C552 997 554 1011 554 1024 C554 1037 552 1051 550 1064 C548 1077 543 1092 542 1104 C541 1116 545 1131 546 1136" stroke="#F3E8D7" stroke-width="6"/></g>
+<g class="ln ln-head"><path d="M331 795 C335 799 347 814 355 821 C363 828 371 832 379 834 C387 836 395 834 403 834 C411 834 423 832 427 832" stroke="#11272B" stroke-opacity=".5" stroke-width="13"/><path d="M331 795 C335 799 347 814 355 821 C363 828 371 832 379 834 C387 836 395 834 403 834 C411 834 423 832 427 832" stroke="#E5B67C" stroke-width="6" stroke-dasharray="16 12"/></g>
+<g class="ln ln-heart"><path d="M833 837 C825 834 801 826 785 819 C769 812 753 805 737 798 C721 791 705 786 689 779 C673 772 657 764 641 754 C625 744 607 728 593 722 C579 716 570 718 559 717 C548 716 537 715 527 714 C517 713 506 711 497 709 C488 707 481 706 473 704 C465 702 457 696 449 694 C441 692 433 695 425 694 C417 693 409 693 401 690 C393 687 381 680 377 678" stroke="#11272B" stroke-opacity=".5" stroke-width="13"/><path d="M833 837 C825 834 801 826 785 819 C769 812 753 805 737 798 C721 791 705 786 689 779 C673 772 657 764 641 754 C625 744 607 728 593 722 C579 716 570 718 559 717 C548 716 537 715 527 714 C517 713 506 711 497 709 C488 707 481 706 473 704 C465 702 457 696 449 694 C441 692 433 695 425 694 C417 693 409 693 401 690 C393 687 381 680 377 678" stroke="#D47A65" stroke-width="6"/></g>
+</g>
+<g font-family="Noto Sans, system-ui, sans-serif" font-size="34" font-weight="600">
+<path d="M785 819 L900 740" stroke="#D47A65" stroke-width="2.5" opacity=".9" fill="none"/>
+<text x="908" y="752" text-anchor="start" fill="#D47A65">Heart</text>
+<path d="M331 795 L250 690" stroke="#E5B67C" stroke-width="2.5" opacity=".9" fill="none"/>
+<text x="242" y="702" text-anchor="end" fill="#E5B67C">Head</text>
+<text x="242" y="734" text-anchor="end" fill="#E5B67C" font-size="26" font-weight="400">(faint)</text>
+<path d="M550 1064 L150 1205" stroke="#F3E8D7" stroke-width="2.5" opacity=".9" fill="none"/>
+<text x="142" y="1217" text-anchor="end" fill="#F3E8D7">Life</text>
+</g>
+</svg>
+</figure>
+<div>
+<ul class="line-key">
+<li class="k-heart" tabindex="0"><i class="sw" style="--c:#D47A65"></i><div><strong>Heart line, clear</strong><span>Traditionally linked with love and emotional connection</span></div></li>
+<li class="k-head" tabindex="0"><i class="sw dash" style="--c:#E5B67C"></i><div><strong>Head line, faint</strong><span>Traditionally linked with thinking and decision-making styles</span></div></li>
+<li class="k-life" tabindex="0"><i class="sw" style="--c:#F3E8D7"></i><div><strong>Life line, clear</strong><span>Traditionally linked with vitality and enthusiasm, never with how long you live</span></div></li>
+<li class="none"><i class="sw off" style="--c:#9AA5A2"></i><div><strong>Fate line, not found</strong><span>No fate line could be followed in this photo, so none is drawn</span></div></li>
+</ul>
+<p class="small">Solid lines are clear creases, dashed lines are faint ones, and creases that can't be seen aren't drawn. The meanings are traditional palmistry interpretations, not science. Illustrative sample photo; in the app, the map is drawn on your own photo.</p>
+</div>
+</div>
+<div class="sample-reading">
+<h3>What the sample hand says</h3>
+<div class="grid">
+<div class="card"><h3>Love</h3><p>The heart line runs long and clear toward the index finger: read as someone who loves with hope and loyalty.</p></div>
+<div class="card"><h3>Personality</h3><p>A light, quick head line: read as someone who trusts first impressions and connects ideas others miss.</p></div>
+<div class="card"><h3>Career</h3><p>No fate line could be followed: palmists read that as a path you build yourself, with your strongest work ahead.</p></div>
+<div class="card"><h3>Health and Energy</h3><p>A wide, sweeping life line: read as vitality and enthusiasm. Wellbeing only, never medical advice.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="block sec-teal" id="signature" aria-labelledby="sig-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Palm Signature</div>
+<h2 id="sig-title">Meet your Palm Signature</h2>
+<p>Every reading ends with a Palm Signature: your hand's element, a name, three traits and a line to remember. Pick an element to see a sample.</p>
+</div>
+<fieldset class="sig-switch">
+<legend class="vh">Choose an element to see its sample Palm Signature</legend>
+<input class="vh" type="radio" name="element" id="el-air" value="air" checked>
+<input class="vh" type="radio" name="element" id="el-earth" value="earth">
+<input class="vh" type="radio" name="element" id="el-fire" value="fire">
+<input class="vh" type="radio" name="element" id="el-water" value="water">
+<div class="el-picks"><label for="el-air"><img src="signature-air.jpg" alt="" width="640" height="800" loading="lazy"><span>Air</span></label><label for="el-earth"><img src="signature-earth.jpg" alt="" width="640" height="800" loading="lazy"><span>Earth</span></label><label for="el-fire"><img src="signature-fire.jpg" alt="" width="640" height="800" loading="lazy"><span>Fire</span></label><label for="el-water"><img src="signature-water.jpg" alt="" width="640" height="800" loading="lazy"><span>Water</span></label></div>
+<div class="el-panel p-air">
+<div>
+<div class="signature sig-air">
+<span class="tag">Sample</span>
+<div class="label">Palm Signature</div>
+<h3>Quiet Alchemist</h3>
+<div class="el">Element: Air &middot; Square palm, long fingers</div>
+<ul><li>Curious</li><li>Warm hearted</li><li>Self made</li></ul>
+<blockquote>"You turn ideas into something real, and you do it your own way."</blockquote>
+</div>
+<div class="share-row"><button class="btn btn-secondary" type="button" data-share="My Palmbond sample Palm Signature: Quiet Alchemist, a Air hand. You turn ideas into something real, and you do it your own way.">Share this Signature</button><span class="share-status" role="status" aria-live="polite"></span></div>
+</div>
+<div class="el-read">
+<div class="card"><h3>Love</h3><p>Your heart line runs long and clear toward your index finger. In palmistry that is the mark of someone who loves with hope and loyalty, and who chooses a few deep bonds over many easy ones.</p></div>
+<div class="card"><h3>Work and purpose</h3><p>Air hands are traditionally linked with communicators and thinkers. Work that lets you create and share ideas suits this hand best, and your strongest chapters are still ahead.</p></div>
+<div class="card"><h3>Health and Energy</h3><p>Tradition says Air hands recharge through curiosity: new ideas, good conversation and a change of scene. About wellbeing only, never medical advice.</p></div>
+</div>
+</div>
+<div class="el-panel p-earth">
+<div>
+<div class="signature sig-earth">
+<span class="tag">Sample</span>
+<div class="label">Palm Signature</div>
+<h3>Steady Gardener</h3>
+<div class="el">Element: Earth &middot; Square palm, short fingers</div>
+<ul><li>Grounded</li><li>Patient</li><li>Loyal</li></ul>
+<blockquote>"You build slowly and carefully, and what you build lasts."</blockquote>
+</div>
+<div class="share-row"><button class="btn btn-secondary" type="button" data-share="My Palmbond sample Palm Signature: Steady Gardener, a Earth hand. You build slowly and carefully, and what you build lasts.">Share this Signature</button><span class="share-status" role="status" aria-live="polite"></span></div>
+</div>
+<div class="el-read">
+<div class="card"><h3>Love</h3><p>Earth hands are traditionally read as steady, devoted partners who show love through care and reliability more than grand words.</p></div>
+<div class="card"><h3>Work and purpose</h3><p>Palmists link sturdy Earth hands with practical builders who finish what they start and trust what they can make with their own hands.</p></div>
+<div class="card"><h3>Health and Energy</h3><p>Earth hands are said to recharge outdoors and through routine: a walk, a garden, a good meal at home. About wellbeing only, never medical advice.</p></div>
+</div>
+</div>
+<div class="el-panel p-fire">
+<div>
+<div class="signature sig-fire">
+<span class="tag">Sample</span>
+<div class="label">Palm Signature</div>
+<h3>Bright Pathfinder</h3>
+<div class="el">Element: Fire &middot; Long palm, short fingers</div>
+<ul><li>Bold</li><li>Driven</li><li>Inspiring</li></ul>
+<blockquote>"You see a spark where others see nothing, and you follow it."</blockquote>
+</div>
+<div class="share-row"><button class="btn btn-secondary" type="button" data-share="My Palmbond sample Palm Signature: Bright Pathfinder, a Fire hand. You see a spark where others see nothing, and you follow it.">Share this Signature</button><span class="share-status" role="status" aria-live="polite"></span></div>
+</div>
+<div class="el-read">
+<div class="card"><h3>Love</h3><p>Fire hands are traditionally read as warm and passionate, quick to fall for someone and generous with attention.</p></div>
+<div class="card"><h3>Work and purpose</h3><p>Tradition links Fire hands with starters and leaders who thrive on new projects and need room to move.</p></div>
+<div class="card"><h3>Health and Energy</h3><p>Fire energy is said to run in bursts. These hands recharge through movement, a challenge and a little adventure, with real rest in between. About wellbeing only, never medical advice.</p></div>
+</div>
+</div>
+<div class="el-panel p-water">
+<div>
+<div class="signature sig-water">
+<span class="tag">Sample</span>
+<div class="label">Palm Signature</div>
+<h3>Deep Listener</h3>
+<div class="el">Element: Water &middot; Long palm, long fingers</div>
+<ul><li>Intuitive</li><li>Gentle</li><li>Imaginative</li></ul>
+<blockquote>"You notice what others miss, and people feel understood around you."</blockquote>
+</div>
+<div class="share-row"><button class="btn btn-secondary" type="button" data-share="My Palmbond sample Palm Signature: Deep Listener, a Water hand. You notice what others miss, and people feel understood around you.">Share this Signature</button><span class="share-status" role="status" aria-live="polite"></span></div>
+</div>
+<div class="el-read">
+<div class="card"><h3>Love</h3><p>Water hands are traditionally read as tender and loyal, tuned in to how the people they love are feeling.</p></div>
+<div class="card"><h3>Work and purpose</h3><p>Palmists connect long, slender Water hands with creative and caring work, where imagination and empathy count.</p></div>
+<div class="card"><h3>Health and Energy</h3><p>Water hands are said to recharge through quiet: music, water and time alone with a good story. About wellbeing only, never medical advice.</p></div>
+</div>
+</div>
+</fieldset>
+</div></section>
+
+<section class="block sec-dark" id="categories" aria-labelledby="tiles-title"><div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Reading categories</div>
 <h2 id="tiles-title">Every part of your reading, one tap away</h2>
 <p>Your free reading is organised into these sections. Tap one for a taste from the sample reading.</p>
 </div>
 <div class="tiles">
-<button class="tile t-love" type="button" popovertarget="taste-love" aria-haspopup="dialog"><span><img src="icon-love.png" alt="" width="28" height="28">Love</span></button>
-<button class="tile t-money" type="button" popovertarget="taste-money" aria-haspopup="dialog"><span><img src="icon-money.png" alt="" width="28" height="28">Money</span></button>
-<button class="tile t-career" type="button" popovertarget="taste-career" aria-haspopup="dialog"><span><img src="icon-career.png" alt="" width="28" height="28">Career</span></button>
-<button class="tile t-health" type="button" popovertarget="taste-health" aria-haspopup="dialog"><span><img src="icon-health.png" alt="" width="28" height="28">Health and Energy</span></button>
-<button class="tile t-personality" type="button" popovertarget="taste-personality" aria-haspopup="dialog"><span><img src="icon-personality.png" alt="" width="28" height="28">Personality</span></button>
-<button class="tile t-life" type="button" popovertarget="taste-life" aria-haspopup="dialog"><span><img src="icon-life.png" alt="" width="28" height="28">Life Path</span></button>
-<button class="tile t-hands" type="button" popovertarget="taste-hands" aria-haspopup="dialog"><span><img src="icon-hands.png" alt="" width="28" height="28">Both Hands</span></button>
+<button class="tile t-love" type="button" popovertarget="taste-love" aria-haspopup="dialog"><span><img src="icon-love.png" alt="" width="28" height="28"><span>Love</span></span></button>
+<button class="tile t-money" type="button" popovertarget="taste-money" aria-haspopup="dialog"><span><img src="icon-money.png" alt="" width="28" height="28"><span>Money</span></span></button>
+<button class="tile t-career" type="button" popovertarget="taste-career" aria-haspopup="dialog"><span><img src="icon-career.png" alt="" width="28" height="28"><span>Career</span></span></button>
+<button class="tile t-health" type="button" popovertarget="taste-health" aria-haspopup="dialog"><span><img src="icon-health.png" alt="" width="28" height="28"><span>Health and Energy</span></span></button>
+<button class="tile t-personality" type="button" popovertarget="taste-personality" aria-haspopup="dialog"><span><img src="icon-personality.png" alt="" width="28" height="28"><span>Personality</span></span></button>
+<button class="tile t-life" type="button" popovertarget="taste-life" aria-haspopup="dialog"><span><img src="icon-life.png" alt="" width="28" height="28"><span>Life Path</span></span></button>
+<button class="tile t-hands wide" type="button" popovertarget="taste-hands" aria-haspopup="dialog"><span><img src="icon-hands.png" alt="" width="28" height="28"><span>Both Hands<small>Compare the hand you were born with and who you are becoming</small></span></span></button>
 </div>
 <div class="taste" id="taste-love" popover role="dialog" aria-labelledby="taste-love-title">
-<p class="tag">From the sample Air reading</p>
+<p class="tag">From the sample reading</p>
 <h3 id="taste-love-title">Love</h3>
-<p>The heart line curves up and ends under the index finger, with a small branch rising from it. In palmistry that's the mark of someone who loves with hope and loyalty, and who chooses a few deep bonds over many easy ones.</p>
+<p>The heart line runs long and clear from the edge of the palm up toward the index finger. In palmistry that's the mark of someone who loves with hope and loyalty, and who chooses a few deep bonds over many easy ones.</p>
 <p class="small">For entertainment and self-reflection.</p>
 <div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-love" popovertargetaction="hide">Close</button></div>
 </div>
 <div class="taste" id="taste-money" popover role="dialog" aria-labelledby="taste-money-title">
-<p class="tag">From the sample Air reading</p>
+<p class="tag">From the sample reading</p>
 <h3 id="taste-money-title">Money</h3>
 <p>A full Mount of Apollo with a small star on it is the classic palmistry sign that reward follows what you create and feel proud of, rather than what you force.</p>
 <p class="small">For entertainment and self-reflection.</p>
 <div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-money" popovertargetaction="hide">Close</button></div>
 </div>
 <div class="taste" id="taste-career" popover role="dialog" aria-labelledby="taste-career-title">
-<p class="tag">From the sample Air reading</p>
+<p class="tag">From the sample reading</p>
 <h3 id="taste-career-title">Career</h3>
-<p>The fate line starts faint and grows stronger as it climbs toward the middle finger. That's read as a path you build yourself, with your strongest work still ahead.</p>
+<p>No fate line could be followed in the sample photo. Palmists read that as a path you build yourself instead of one handed to you, with your strongest work still ahead.</p>
 <p class="small">For entertainment and self-reflection.</p>
 <div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-career" popovertargetaction="hide">Close</button></div>
 </div>
 <div class="taste" id="taste-health" popover role="dialog" aria-labelledby="taste-health-title">
-<p class="tag">From the sample Air reading</p>
+<p class="tag">From the sample reading</p>
 <h3 id="taste-health-title">Health and Energy</h3>
-<p>A wide, sweeping life line with a sister line beside it is read as steady, renewable energy. This hand recharges best through new ideas, good conversation and a change of scene. It's about wellbeing only, never medical advice.</p>
+<p>The life line sweeps wide around the thumb, which tradition reads as vitality and enthusiasm. This hand recharges best through new ideas, good conversation and a change of scene. It's about wellbeing only, never medical advice.</p>
 <p class="small">For entertainment and self-reflection.</p>
 <div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-health" popovertargetaction="hide">Close</button></div>
 </div>
 <div class="taste" id="taste-personality" popover role="dialog" aria-labelledby="taste-personality-title">
-<p class="tag">From the sample Air reading</p>
+<p class="tag">From the sample reading</p>
 <h3 id="taste-personality-title">Personality</h3>
-<p>A long, gently sloping head line marks someone who sees connections other people miss and enjoys turning them into something real.</p>
+<p>A light, quick head line marks someone who trusts first impressions, sees connections other people miss and enjoys turning them into something real.</p>
 <p class="small">For entertainment and self-reflection.</p>
 <div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-personality" popovertargetaction="hide">Close</button></div>
 </div>
 <div class="taste" id="taste-life" popover role="dialog" aria-labelledby="taste-life-title">
-<p class="tag">From the sample Air reading</p>
+<p class="tag">From the sample reading</p>
 <h3 id="taste-life-title">Life Path</h3>
-<p>Trust the ideas that keep coming back to you; they're your compass. This hand's lines describe a route you can change without losing the aim.</p>
+<p>Trust the ideas that keep coming back to you; they're your compass. This hand describes a route you can change without losing the aim.</p>
 <p class="small">For entertainment and self-reflection.</p>
 <div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-life" popovertargetaction="hide">Close</button></div>
 </div>
 <div class="taste" id="taste-hands" popover role="dialog" aria-labelledby="taste-hands-title">
-<p class="tag">From the sample Air reading</p>
+<p class="tag">From the sample reading</p>
 <h3 id="taste-hands-title">Both Hands</h3>
-<p>The left hand, what you were born with, is dreamy and sensitive. The right hand, who you're becoming, adds structure, confidence and a clear sense of direction.</p>
+<p>Palmbond reads both palms: the hand you were born with and the hand that shows who you're becoming. Comparing them shows how far you've come.</p>
 <p class="small">For entertainment and self-reflection.</p>
 <div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-hands" popovertargetaction="hide">Close</button></div>
 </div>
 </div></section>
 
-<section class="block alt" id="how" aria-labelledby="how-title"><div class="wrap">
+<section class="block sec-ivory" id="features" aria-labelledby="feat-title"><div class="wrap">
 <div class="section-head">
-<h2 id="how-title">How capture works</h2>
-<p>Two photos, a few seconds each. Palmbond only reads what it can actually see.</p>
+<div class="eyebrow">Go deeper</div>
+<h2 id="feat-title">Palm Match and Palm Evolution</h2>
 </div>
-<ol class="steps">
-<li><strong>Agree first</strong>A short screen explains how your photos are used before anything is sent. You can still explore the palmistry guides if you'd rather not.</li>
-<li><strong>Photograph both palms</strong>A guide outline shows where to place each palm and tells you which hand to show, left or right. Or pick photos with your phone's own photo picker.</li>
-<li><strong>Quick quality check</strong>Palmbond checks light and focus before using a photo, and lets you retake it in one tap.</li>
-<li><strong>See your palm map</strong>Lines are traced on your own photo and marked by how clearly they show. Lines that aren't visible in the photo aren't drawn.</li>
-</ol>
-<div class="legend" aria-label="Palm map legend">
-<span><i aria-hidden="true"></i>Clear line</span>
-<span><i class="faint" aria-hidden="true"></i>Faint line</span>
-<span><i class="none" aria-hidden="true"></i>Not visible</span>
+<div class="features">
+<article class="feature"><div class="art" style="background-image:url('tile-love.jpg')" role="img" aria-label="Two people sharing a quiet moment at dusk"></div><div class="body">
+<h3>Palm Match</h3>
+<p class="small">Compare palms with someone close.</p>
+<ul><li>See where your hands align and where they differ</li><li>For a partner, a friend or family</li><li>Each person agrees to their own photos</li></ul>
+<p class="price-line">$6.99 per match</p>
+</div></article>
+<article class="feature"><div class="art" style="background-image:url('tile-life.jpg')" role="img" aria-label="A path leading toward a distant mountain"></div><div class="body">
+<h3>Palm Evolution</h3>
+<p class="small">See how your lines change over time.</p>
+<ul><li>A rescan every 3 months with what changed</li><li>Your full reading for every scan</li><li>Unlimited Ask Your Palm questions, and Palm Match included</li></ul>
+<p class="price-line">$19.99 per year, renews automatically</p>
+</div></article>
 </div>
 </div></section>
 
-<section class="block" id="sample" aria-labelledby="sample-title"><div class="wrap">
+<section class="block sec-teal" id="pricing" aria-labelledby="pricing-title"><div class="wrap">
 <div class="section-head">
-<h2 id="sample-title">A sample reading</h2>
-<p>This is the sample hand built into the app, so you can see a full reading before you take a photo.</p>
-</div>
-<div class="palmmap">
-<figure class="palmmap-art">
-<svg class="palm-svg" viewBox="0 0 1080 1260" role="img" aria-labelledby="palmmap-title palmmap-desc" xmlns="http://www.w3.org/2000/svg">
-<title id="palmmap-title">Sample palm map</title>
-<desc id="palmmap-desc">An open palm with lines traced over the creases visible in the photo: the heart line in coral, the head line in gold and the life line in cream are clear and drawn solid; the fate line in grey is faint and drawn dashed.</desc>
-<image href="palm-map.jpg" x="0" y="0" width="1080" height="1260"/>
-<g fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M425 742 C431 749 452 770 462 785 C472 800 480 815 487 830 C494 845 498 860 503 875 C508 890 512 906 516 920 C520 934 522 947 524 960 C526 973 527 987 526 1000 C525 1013 522 1027 518 1040 C514 1053 507 1067 500 1078 C493 1089 484 1099 474 1108 C464 1117 451 1126 440 1132 C429 1138 415 1143 410 1145" stroke="#11272B" stroke-opacity=".5" stroke-width="13"/>
-<path d="M425 742 C431 749 452 770 462 785 C472 800 480 815 487 830 C494 845 498 860 503 875 C508 890 512 906 516 920 C520 934 522 947 524 960 C526 973 527 987 526 1000 C525 1013 522 1027 518 1040 C514 1053 507 1067 500 1078 C493 1089 484 1099 474 1108 C464 1117 451 1126 440 1132 C429 1138 415 1143 410 1145" stroke="#F3E8DA" stroke-width="6"/>
-<path d="M355 728 C364 729 392 732 410 735 C428 738 443 742 460 748 C477 754 493 760 510 768 C527 776 544 787 560 796 C576 805 591 815 605 824 C619 833 632 842 645 850 C658 858 674 868 680 872" stroke="#11272B" stroke-opacity=".5" stroke-width="13"/>
-<path d="M355 728 C364 729 392 732 410 735 C428 738 443 742 460 748 C477 754 493 760 510 768 C527 776 544 787 560 796 C576 805 591 815 605 824 C619 833 632 842 645 850 C658 858 674 868 680 872" stroke="#E5B67C" stroke-width="6"/>
-<path d="M830 828 C823 826 803 819 790 815 C777 811 765 806 750 802 C735 798 717 795 700 790 C683 785 667 779 650 773 C633 767 617 760 600 754 C583 748 567 741 550 735 C533 729 517 722 500 716 C483 710 466 703 450 697 C434 691 412 684 405 682" stroke="#11272B" stroke-opacity=".5" stroke-width="13"/>
-<path d="M830 828 C823 826 803 819 790 815 C777 811 765 806 750 802 C735 798 717 795 700 790 C683 785 667 779 650 773 C633 767 617 760 600 754 C583 748 567 741 550 735 C533 729 517 722 500 716 C483 710 466 703 450 697 C434 691 412 684 405 682" stroke="#D47A65" stroke-width="6"/>
-<path d="M470 1150 C476 1144 494 1128 505 1115 C516 1102 526 1089 535 1075 C544 1061 552 1046 560 1030 C568 1014 572 997 580 980 C588 963 597 948 605 930 C613 912 622 892 630 875 C638 858 647 838 650 830" stroke="#11272B" stroke-opacity=".5" stroke-width="13"/>
-<path d="M470 1150 C476 1144 494 1128 505 1115 C516 1102 526 1089 535 1075 C544 1061 552 1046 560 1030 C568 1014 572 997 580 980 C588 963 597 948 605 930 C613 912 622 892 630 875 C638 858 647 838 650 830" stroke="#B9C6C2" stroke-width="6" stroke-dasharray="18 13"/>
-</g>
-<g font-family="Noto Sans, system-ui, sans-serif" font-size="34" font-weight="600">
-<path d="M790 815 L905 760" stroke="#D47A65" stroke-width="2.5" opacity=".9"/>
-<text x="913" y="772" fill="#D47A65">Heart</text>
-<path d="M680 872 L905 905" stroke="#E5B67C" stroke-width="2.5" opacity=".9"/>
-<text x="913" y="917" fill="#E5B67C">Head</text>
-<path d="M605 930 L905 1030" stroke="#B9C6C2" stroke-width="2.5" opacity=".9"/>
-<text x="913" y="1042" fill="#B9C6C2">Fate</text>
-<text x="913" y="1076" fill="#B9C6C2" font-size="26" font-weight="400">(faint)</text>
-<path d="M474 1108 L140 1215" stroke="#F3E8DA" stroke-width="2.5" opacity=".9"/>
-<text x="132" y="1227" text-anchor="end" fill="#F3E8DA">Life</text>
-</g>
-</svg>
-</figure>
-<div class="palmmap-text">
-<span class="tag">Sample palm map</span>
-<h3>See your palm map</h3>
-<p>Palmbond traces only the creases it can actually see on your own photo and marks how clearly each one shows. On the sample hand, the heart, head and life lines are clear, and the fate line is faint. The meanings below are traditional palmistry interpretations, not science.</p>
-<ul class="line-key">
-<li><i class="sw" style="--c:#D47A65"></i><strong>Heart line</strong> love and emotional connection</li>
-<li><i class="sw" style="--c:#E5B67C"></i><strong>Head line</strong> thinking and decision-making styles</li>
-<li><i class="sw" style="--c:#F3E8DA"></i><strong>Life line</strong> vitality and enthusiasm, never how long you live</li>
-<li><i class="sw dash" style="--c:#B9C6C2"></i><strong>Fate line</strong> direction and sense of purpose</li>
-</ul>
-<p class="small">Solid lines are clear creases, dashed lines are faint ones, and creases that can't be seen aren't drawn. Sample illustration; in the app, the map is drawn on your own photo.</p>
-</div>
-</div>
-<div class="sample">
-<fieldset class="sample-col sig-switch">
-<legend class="vh">Choose an element to see its Palm Signature</legend>
-<input class="vh" type="radio" name="element" id="el-air" value="air" checked>
-<input class="vh" type="radio" name="element" id="el-earth" value="earth">
-<input class="vh" type="radio" name="element" id="el-fire" value="fire">
-<input class="vh" type="radio" name="element" id="el-water" value="water">
-<div class="signature sig-air">
-<span class="tag">Sample Palm Signature</span>
-<div class="label">Your Palm Signature</div>
-<h3>Quiet Alchemist</h3>
-<div class="el">Element: Air</div>
-<ul><li>Curious</li><li>Warm hearted</li><li>Self made</li></ul>
-<blockquote>"You turn ideas into something real, and you do it your own way."</blockquote>
-</div>
-<div class="signature sig-earth">
-<span class="tag">Sample Palm Signature</span>
-<div class="label">Your Palm Signature</div>
-<h3>Steady Gardener</h3>
-<div class="el">Element: Earth</div>
-<ul><li>Grounded</li><li>Patient</li><li>Loyal</li></ul>
-<blockquote>"You build slowly and carefully, and what you build lasts."</blockquote>
-</div>
-<div class="signature sig-fire">
-<span class="tag">Sample Palm Signature</span>
-<div class="label">Your Palm Signature</div>
-<h3>Bright Pathfinder</h3>
-<div class="el">Element: Fire</div>
-<ul><li>Bold</li><li>Driven</li><li>Inspiring</li></ul>
-<blockquote>"You see a spark where others see nothing, and you follow it."</blockquote>
-</div>
-<div class="signature sig-water">
-<span class="tag">Sample Palm Signature</span>
-<div class="label">Your Palm Signature</div>
-<h3>Deep Listener</h3>
-<div class="el">Element: Water</div>
-<ul><li>Intuitive</li><li>Gentle</li><li>Imaginative</li></ul>
-<blockquote>"You notice what others miss, and people feel understood around you."</blockquote>
-</div>
-<div class="elements">
-<p class="small">Tap an element to see its Palm Signature. The sample reading beside it is for the Air hand.</p>
-<div class="el-picks">
-<label for="el-air"><img src="signature-air.jpg" alt="" width="640" height="800" loading="lazy"><span>Air</span></label>
-<label for="el-earth"><img src="signature-earth.jpg" alt="" width="640" height="800" loading="lazy"><span>Earth</span></label>
-<label for="el-fire"><img src="signature-fire.jpg" alt="" width="640" height="800" loading="lazy"><span>Fire</span></label>
-<label for="el-water"><img src="signature-water.jpg" alt="" width="640" height="800" loading="lazy"><span>Water</span></label>
-</div>
-</div>
-</fieldset>
-<div class="grid">
-<div class="card"><h3>Love</h3><p>The heart line curves up and ends under the index finger with a small branch rising from it. In palmistry that is the mark of someone who loves with hope and loyalty.</p></div>
-<div class="card"><h3>Career</h3><p>The fate line starts faint and grows stronger as it climbs toward the middle finger, read as a path you build yourself, with your strongest work still ahead.</p></div>
-<div class="card"><h3>Health and Energy</h3><p>A wide, sweeping life line with a sister line beside it is read as steady, renewable energy. This hand recharges through new ideas and good conversation.</p></div>
-<div class="card"><h3>Born and becoming</h3><p>The left hand, what you were born with, is dreamy and sensitive. The right hand, who you are becoming, adds structure and a clear sense of direction.</p></div>
-</div>
-</div>
-</div></section>
-
-<section class="block alt" id="pricing" aria-labelledby="pricing-title"><div class="wrap">
-<div class="section-head">
-<h2 id="pricing-title">Pricing</h2>
-<p>Your first reading is free and stays free. Pay only if you want to go deeper.</p>
+<div class="eyebrow">Pricing</div>
+<h2 id="pricing-title">Free first. Go deeper if you like.</h2>
+<p>Your first reading is free and stays free. Pay only if you want more.</p>
 </div>
 <div class="plans">
 <div class="plan"><h3>Free reading</h3><div class="price">$0</div><div class="per">No account, no card</div><ul><li>Your palm map</li><li>Your Palm Signature</li><li>Short readings on love, money, career, health and energy, and personality</li><li>The sample reading and learning guides</li></ul></div>
@@ -238,8 +298,9 @@
 <p class="terms-note">Prices shown in US dollars; the app shows the price in your local currency before you buy. Purchases are made through the App Store or Google Play. Palm Evolution renews each year at the same price until you cancel. Cancel at least 24 hours before the renewal date in your App Store or Google Play account settings; deleting the app does not cancel it. See <a href="terms.html">Terms of use</a> and <a href="support.html#cancel">how to cancel</a>.</p>
 </div></section>
 
-<section class="block" id="privacy" aria-labelledby="privacy-title"><div class="wrap">
+<section class="block sec-ivory" id="privacy" aria-labelledby="privacy-title"><div class="wrap">
 <div class="section-head">
+<div class="eyebrow">Privacy</div>
 <h2 id="privacy-title">Private by design</h2>
 </div>
 <div class="grid">
@@ -248,20 +309,41 @@
 <div class="card"><h3>No account, no ads</h3><p>No sign-up, no ads and no tracking across other apps or websites.</p></div>
 </div>
 <p style="margin-top:24px">Read the full <a href="privacy.html">privacy policy</a>.</p>
+<div class="faq" id="faq">
+<h2>Frequently asked questions</h2>
+<details><summary>What is Palmbond?</summary><p>Palmbond is an AI-powered palm reading experience that uses photos of your own hands to create a personalized reading inspired by traditional palmistry. Explore your personality, relationships, career, money, energy and life path.</p></details>
+<details><summary>How does Palmbond read my palms?</summary><p>Simply photograph both palms using your phone. Palmbond analyzes visible lines, shapes and features of your hands and creates a personalized palm map and reading.</p></details>
+<details><summary>Is my first palm reading really free?</summary><p>Yes! Your first reading includes your palm map, Palm Signature and introductory insights into several areas of your life. No credit card, subscription or account is required.</p></details>
+<details><summary>Why does Palmbond read both hands?</summary><p>In traditional palmistry, your non-dominant hand is associated with your natural tendencies and potential, while your dominant hand reflects your experiences and personal development. Comparing both offers a more complete interpretation.</p></details>
+<details><summary>What is a Palm Signature?</summary><p>Your Palm Signature is a personalized profile inspired by the characteristics of your palms. It includes an associated element (Earth, Air, Fire or Water) along with a distinctive name, personality traits and original illustrated artwork.</p></details>
+<details><summary>How accurate are Palmbond readings?</summary><p>Palmbond uses AI to identify visible palm features and interpret them according to traditional palmistry. While it aims to identify your actual palm lines, palmistry is intended for entertainment and self-discovery, not scientifically validated predictions.</p></details>
+<details><summary>Are my palm photos private?</summary><p>Your palm photos are processed to generate your reading and are not permanently stored by Palmbond. Your readings are saved on your device, and you can delete them whenever you wish. Our <a href="privacy.html">privacy policy</a> explains how our AI providers process information.</p></details>
+<details><summary>Can I compare my palms with someone else's?</summary><p>Yes! Palm Match explores similarities and differences between your palm readings. You can use it with a partner, friend or family member, provided both participants consent to having their palms read.</p></details>
+<details><summary>Can my palm reading change over time?</summary><p>Yes. Palm creases can change, and readings may also vary depending on photo quality and AI interpretation. Palm Evolution allows you to revisit your readings, compare scans and reflect on your personal development over time.</p></details>
+<details><summary>How much does Palmbond cost?</summary><p>Your first reading is free. If you want to explore further, Palmbond offers three optional upgrades:</p><ul><li>Full Palm Reading: $9.99, one-time purchase.</li><li>Palm Match: $6.99 per comparison.</li><li>Palm Evolution: $19.99 per year, including expanded readings, periodic scan comparisons, Palm Match and Ask Your Palm.</li></ul><p>You can enjoy your original free reading without purchasing an upgrade.</p></details>
+</div>
 </div></section>
 
-<section class="block alt" id="get" aria-labelledby="get-title"><div class="wrap narrow">
-<h2 id="get-title">Start your free reading</h2>
+<section class="block launch" id="get" aria-labelledby="get-title"><div class="wrap">
+<h2 id="get-title">Your free reading is almost here</h2>
 <p>Palmbond is coming soon to the App Store and Google Play. Your first reading will be free from day one.</p>
-<p class="small">Palmbond is for entertainment and self-reflection, in the style of classic Western palmistry. Readings are not facts or predictions, and nothing in the app is medical, psychological, legal or financial advice.</p>
-<p>Questions? Visit <a href="support.html">Support</a>.</p>
+<div class="badges"><span class="badge"><small>Coming soon to the</small>App Store</span><span class="badge"><small>Coming soon to</small>Google Play</span></div>
+<div class="actions"><a class="btn btn-secondary" href="#sample" style="color:#F3E8D7;border-color:#B9C6C2">Explore the sample reading</a></div>
+<p class="small" style="color:#B9C6C2">Palmbond is for entertainment and self-reflection, in the style of classic Western palmistry. Readings are not facts or predictions, and nothing in the app is medical, psychological, legal or financial advice.</p>
 </div></section>
 </main>
 <footer><div class="wrap">
-<p class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="support.html">Support</a><a href="support.html#delete">Delete your data</a></p>
+<p class="links"><a href="index.html#how">How It Works</a><a href="index.html#sample">Sample Reading</a><a href="index.html#pricing">Pricing</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="support.html#delete">Delete your data</a></p>
 <p>Palmbond is for entertainment and self-reflection. Readings are not facts, predictions or advice of any kind.</p>
 <p>&copy; 2026 Clayton Wilcox International LLC. Apple and the App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.</p>
 <p>Sister app: <a href="https://kindredstars.app">Kindred Stars</a>, birth chart and Chinese zodiac compatibility.</p>
 </div></footer>
+<script>
+document.querySelectorAll("[data-share]").forEach(function(b){b.addEventListener("click",async function(){
+var text=b.getAttribute("data-share"),url="https://palmbond.app/#signature",st=b.parentNode.querySelector(".share-status");
+try{if(navigator.share){await navigator.share({title:"Palmbond",text:text,url:url});return}}catch(e){if(e&&e.name==="AbortError")return}
+try{await navigator.clipboard.writeText(text+" "+url);st.textContent="Copied. Paste it anywhere to share."}catch(e){st.textContent=text+" "+url}
+})});
+</script>
 </body>
 </html>
