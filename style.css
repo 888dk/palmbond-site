@@ -1,4 +1,4 @@
-/* Palmbond site v13. Dark cinematic sections alternating with warm ivory; legal and support pages stay light. Brand Guidelines v3. */
+/* Palmbond site v14. Dark cinematic sections alternating with warm ivory; legal and support pages stay light. Brand Guidelines v3. */
 @font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:600;font-display:swap;src:url("cormorant-garamond-latin-600-italic.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:500;font-display:swap;src:url("noto-serif-display-latin-500-normal.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:600;font-display:swap;src:url("noto-serif-display-latin-600-normal.woff2") format("woff2")}
@@ -232,3 +232,20 @@ footer a{color:#B9C6C2}
 footer .links{display:flex;flex-wrap:wrap;gap:0 var(--s1);margin-bottom:var(--s3)}
 footer .links a{display:inline-flex;align-items:center;min-height:44px;padding-right:var(--s3);font-weight:600}
 footer p{margin-bottom:var(--s2)}
+
+/* v14: mounts on the sample palm. Subtle dots; tap one for its name and traditional meaning. */
+.palmmap-art{position:relative;overflow:visible}
+.palmmap-art .palm-svg{border-radius:var(--radius)}
+details.mount{position:absolute;transform:translate(-50%,-50%);z-index:2}
+details.mount[open]{z-index:5}
+details.mount summary{list-style:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;cursor:pointer}
+details.mount summary::-webkit-details-marker{display:none}
+details.mount .dot{display:block;width:12px;height:12px;border-radius:50%;background:rgba(243,232,215,.8);box-shadow:0 0 0 3px rgba(17,39,43,.4),0 0 0 5px rgba(243,232,215,.25);transition:transform .18s ease}
+details.mount summary:hover .dot,details.mount[open] .dot{transform:scale(1.2);background:var(--coral)}
+details.mount summary:focus-visible{outline:3px solid var(--focus);outline-offset:0}
+details.mount .tip{position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);width:220px;background:#11272B;color:#C9D3D0;border:1px solid rgba(243,232,215,.3);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.4;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+details.mount .tip strong{display:block;color:#F3E8D7;margin-bottom:2px}
+details.mount.m-l .tip{left:0;transform:none}
+details.mount.m-r .tip{left:auto;right:0;transform:none}
+.sw-dot{display:block;width:40px;height:18px;position:relative}
+.sw-dot::after{content:"";position:absolute;left:14px;top:3px;width:12px;height:12px;border-radius:50%;background:rgba(243,232,215,.85);box-shadow:0 0 0 3px rgba(17,39,43,.6)}
