@@ -309,7 +309,7 @@ details.mount.m-r .tip{left:auto;right:0;transform:none}
    From 768px the picture is drawn whole (never cropped) at the right. Its width is the smallest of: the hero width, the hero height x 16/9,
    and the width that keeps the people (the right 58% of each picture) clear of the text column (--copy). The left and bottom edges fade into the page. */
 .hero-art{overflow:hidden;background:#11272B!important;z-index:0}
-.hero-art .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1s ease}
+.hero-art .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .4s ease}
 .hero-art .slide.is-on{opacity:1}
 .hero-art .slide picture{display:block;width:100%;height:100%}
 .hero-art .slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:right top}

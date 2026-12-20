@@ -10,11 +10,11 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="home">
-<!-- Palmbond site v20 -->
+<!-- Palmbond site v21 -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html" aria-label="Palmbond home"><img src="logo-mark.png" alt="" width="34" height="34">Palmbond</a>
@@ -400,8 +400,8 @@ catch(err){st.textContent="We couldn't save your email. Please try again.";st.cl
 finally{busy=false;btn.disabled=false}})})();
 </script>
 <script>
-/* Hero scenes. INTERVAL is the time each scene shows, in milliseconds (4000 = 4 seconds). */
-(function(){var INTERVAL=4000;
+/* Hero scenes. INTERVAL is the time each scene shows, in milliseconds (1500 = 1.5 seconds). */
+(function(){var INTERVAL=1500;
 var box=document.querySelector(".hero-art");if(!box)return;var hero=box.closest(".hero");
 var slides=[].slice.call(box.querySelectorAll(".slide")),dots=[].slice.call(box.querySelectorAll(".dot")),btn=box.querySelector(".hero-pause");
 if(slides.length<2)return;
@@ -416,7 +416,7 @@ dots.forEach(function(d,i){d.addEventListener("click",function(){show(i);run()})
 hero.addEventListener("mouseenter",function(){held=true;stop()});hero.addEventListener("mouseleave",function(){held=false;run()});
 hero.addEventListener("focusin",function(){held=true;stop()});hero.addEventListener("focusout",function(e){if(!hero.contains(e.relatedTarget)){held=false;run()}});
 document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else run()});
-label();load(1);run()})();
+label();slides.forEach(function(s,i){load(i)});run()})();
 </script>
 </body>
 </html>
