@@ -10,11 +10,11 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="style.css?v=20">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="home">
-<!-- Palmbond site v19 -->
+<!-- Palmbond site v20 -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html" aria-label="Palmbond home"><img src="logo-mark.png" alt="" width="34" height="34">Palmbond</a>
@@ -22,7 +22,7 @@
 </div></header>
 <main id="main">
 
-<section class="hero" aria-labelledby="hero-title"><div class="hero-art" aria-hidden="true"></div><div class="wrap"><div class="hero-copy">
+<section class="hero" aria-labelledby="hero-title"><div class="hero-art" role="region" aria-roledescription="carousel" aria-label="Scenes of palm reading moments"><figure class="slide p1 is-on" aria-roledescription="slide" aria-label="1 of 4: Looking ahead"><picture><source media="(max-width:767px)" srcset="hero-mobile.jpg"><img src="hero.jpg" alt="Two people in a city at dusk under red blossoms, looking up toward the evening sky" width="1920" height="1080" fetchpriority="high"></picture></figure><figure class="slide p2" aria-roledescription="slide" aria-label="2 of 4: Reading together" aria-hidden="true"><picture><source media="(max-width:767px)" data-srcset="hero-love-m.jpg"><img data-src="hero-love.jpg" alt="A couple sitting on stone steps by a river at sunset while he gently studies her open palm" width="1920" height="1080"></picture></figure><figure class="slide p3" aria-roledescription="slide" aria-label="3 of 4: Comparing palms" aria-hidden="true"><picture><source media="(max-width:767px)" data-srcset="hero-shared-m.jpg"><img data-src="hero-shared.jpg" alt="Two friends laughing at a café table under cherry blossoms, comparing their open palms" width="1920" height="1080"></picture></figure><figure class="slide p4" aria-roledescription="slide" aria-label="4 of 4: Self-discovery" aria-hidden="true"><picture><source media="(max-width:767px)" data-srcset="hero-self-m.jpg"><img data-src="hero-self.jpg" alt="A woman leaning on a bridge rail at sunset, looking thoughtfully at the palm of her raised hand" width="1920" height="1080"></picture></figure><div class="hero-controls"><button class="hero-pause" type="button" aria-label="Pause the scenes"><span class="i-pause" aria-hidden="true"></span></button><button class="dot" type="button" aria-label="Show scene 1 of 4: Looking ahead" aria-current="true"><span></span></button><button class="dot" type="button" aria-label="Show scene 2 of 4: Reading together"><span></span></button><button class="dot" type="button" aria-label="Show scene 3 of 4: Comparing palms"><span></span></button><button class="dot" type="button" aria-label="Show scene 4 of 4: Self-discovery"><span></span></button></div></div><div class="wrap"><div class="hero-copy">
 <p class="wordmark">Palmbond</p>
 <span class="swoosh" aria-hidden="true"></span>
 <div class="eyebrow" style="color:#B9C6C2">Palm reading from your own photos</div>
@@ -398,6 +398,25 @@ try{var r=await fetch(ENDPOINT,{method:"POST",body:new FormData(f),headers:{Acce
 if(r.ok){st.textContent="You're on the list! We'll let you know when Palmbond is available.";st.classList.add("ok");f.reset()}else{throw new Error(r.status)}}
 catch(err){st.textContent="We couldn't save your email. Please try again.";st.classList.add("err")}
 finally{busy=false;btn.disabled=false}})})();
+</script>
+<script>
+/* Hero scenes. INTERVAL is the time each scene shows, in milliseconds (4000 = 4 seconds). */
+(function(){var INTERVAL=4000;
+var box=document.querySelector(".hero-art");if(!box)return;var hero=box.closest(".hero");
+var slides=[].slice.call(box.querySelectorAll(".slide")),dots=[].slice.call(box.querySelectorAll(".dot")),btn=box.querySelector(".hero-pause");
+if(slides.length<2)return;
+var cur=0,timer=null,userPaused=window.matchMedia("(prefers-reduced-motion: reduce)").matches,held=false;
+function load(i){var f=slides[i];if(!f)return;var s=f.querySelector("source[data-srcset]"),im=f.querySelector("img[data-src]");if(s){s.srcset=s.dataset.srcset;s.removeAttribute("data-srcset")}if(im){im.src=im.dataset.src;im.removeAttribute("data-src")}}
+function show(i){i=(i+slides.length)%slides.length;load(i);load((i+1)%slides.length);slides[cur].classList.remove("is-on");slides[cur].setAttribute("aria-hidden","true");dots[cur].removeAttribute("aria-current");cur=i;slides[i].classList.add("is-on");slides[i].removeAttribute("aria-hidden");dots[i].setAttribute("aria-current","true")}
+function stop(){clearInterval(timer);timer=null}
+function run(){stop();if(!userPaused&&!held)timer=setInterval(function(){show(cur+1)},INTERVAL)}
+function label(){btn.setAttribute("aria-label",userPaused?"Play the scenes":"Pause the scenes");btn.firstChild.className=userPaused?"i-play":"i-pause"}
+btn.addEventListener("click",function(){userPaused=!userPaused;label();run()});
+dots.forEach(function(d,i){d.addEventListener("click",function(){show(i);run()})});
+hero.addEventListener("mouseenter",function(){held=true;stop()});hero.addEventListener("mouseleave",function(){held=false;run()});
+hero.addEventListener("focusin",function(){held=true;stop()});hero.addEventListener("focusout",function(e){if(!hero.contains(e.relatedTarget)){held=false;run()}});
+document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else run()});
+label();load(1);run()})();
 </script>
 </body>
 </html>

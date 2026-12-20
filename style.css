@@ -304,3 +304,50 @@ details.mount.m-r .tip{left:auto;right:0;transform:none}
   .hero .wrap{min-height:0;padding-top:0;margin-top:calc(-1 * var(--s6));position:relative}
   .hero-copy{max-width:640px}
 }
+
+/* v20: rotating hero scenes, text on the left and the picture on the right from 768px up. Phones stack the picture above the text.
+   From 768px the picture is drawn whole (never cropped) at the right. Its width is the smallest of: the hero width, the hero height x 16/9,
+   and the width that keeps the people (the right 58% of each picture) clear of the text column (--copy). The left and bottom edges fade into the page. */
+.hero-art{overflow:hidden;background:#11272B!important;z-index:0}
+.hero-art .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1s ease}
+.hero-art .slide.is-on{opacity:1}
+.hero-art .slide picture{display:block;width:100%;height:100%}
+.hero-art .slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:right top}
+.hero-art::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1}
+.hero .wrap{z-index:1;pointer-events:none}
+.hero .wrap a,.hero .wrap button,.hero-copy{pointer-events:auto}
+@media (min-width:768px){
+  .hero{--copy:min(540px,42vw);background:#11272B}
+  .hero-art{display:block;position:absolute;inset:0;width:auto;height:auto;aspect-ratio:auto;max-height:none;container-type:size}
+  .hero .wrap{min-height:min(84vh,740px);padding-top:var(--s7);padding-bottom:var(--s7);margin-top:0;position:relative}
+  .hero-copy{max-width:var(--copy)}
+  .hero h1{font-size:clamp(34px,4.6vw,62px)}
+  .hero-art::after{background:linear-gradient(90deg,rgba(17,39,43,.9) 0%,rgba(17,39,43,.6) 30%,rgba(17,39,43,0) 52%)}
+}
+@media (min-width:768px) and (max-width:1023px){.hero{--copy:46vw}.hero .lead{font-size:16px}}
+@supports (width:1cqw){@media (min-width:768px){
+  .hero-art .slide img{position:absolute;top:0;right:0;height:auto;object-fit:contain;
+    width:min(100cqw,177.78cqh,calc((100cqw - max(0px,(100cqw - 1200px) / 2) - 48px - var(--copy) + 24px) / .58));
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28%),linear-gradient(0deg,transparent 0,#000 22%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 28%),linear-gradient(0deg,transparent 0,#000 22%);mask-composite:intersect}
+}}
+@media (max-width:767px){.hero-art{position:relative}.hero-art::after{background:linear-gradient(0deg,#11272B 0%,rgba(17,39,43,0) 35%)}.hero-art .p1 img{object-position:center 58%}.hero-art .p2 img,.hero-art .p3 img,.hero-art .p4 img{object-position:center}}
+.hero-controls{position:absolute;z-index:2;right:max(16px,calc((100% - 1200px) / 2 + 24px));bottom:24px;display:none;align-items:center;gap:2px;padding:4px 10px 4px 4px;border-radius:999px;background:rgba(17,39,43,.78);border:1px solid rgba(243,232,215,.35)}
+.js .hero-controls{display:flex}
+.hero-controls button{display:grid;place-items:center;border:0;background:none;cursor:pointer;color:#F3E8D7;padding:0}
+.hero-pause{width:44px;height:44px;border-radius:50%}
+.hero-pause:hover{background:rgba(243,232,215,.15)}
+.i-pause{width:12px;height:14px;border-left:4px solid currentColor;border-right:4px solid currentColor}
+.i-play{width:0;height:0;border-left:13px solid currentColor;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.hero-controls .dot{width:28px;height:44px}
+.hero-controls .dot span{display:block;width:10px;height:10px;border-radius:50%;border:1.5px solid #E5B67C;transition:background-color .2s ease,transform .2s ease}
+.hero-controls .dot[aria-current] span{background:#E5B67C;transform:scale(1.15)}
+.hero-controls .dot:hover span{background:rgba(229,182,124,.5)}
+.hero-controls button:focus-visible{outline:3px solid #F3E8D7;outline-offset:1px;border-radius:50%}
+@media (max-width:767px){.hero-controls{top:12px;bottom:auto;right:12px;padding-right:6px}.hero-controls .dot{width:22px}}
+@media (prefers-reduced-motion:reduce){.hero-art .slide{transition:none}}
+
+/* Small screens: long links wrap, and the nav row stays inside the screen */
+main a{overflow-wrap:anywhere}
+@media (max-width:700px){header nav{width:calc(100% + 16px)}}
+@media (max-width:380px){header nav a{padding:0 6px}}
