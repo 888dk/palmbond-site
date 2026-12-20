@@ -11,7 +11,7 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <!-- Palmbond site v7. Images in . -->
@@ -26,7 +26,7 @@
 <p class="wordmark">Palmbond</p>
 <span class="swoosh" aria-hidden="true"></span>
 <div class="eyebrow">Palm reading from your own photos</div>
-<h1 id="hero-title">There's a story in your hands.</h1>
+<h1 id="hero-title">Your future is in your hands.</h1>
 <p class="lead">Photograph both palms and meet your Palm Signature. Palmbond maps the lines it can see on your own hands and gives you a real free reading on love, money, career, health and energy, and personality.</p>
 <div class="actions">
 <a class="btn btn-primary" href="#get">Start my free reading</a>
@@ -39,16 +39,65 @@
 <section class="block" aria-labelledby="tiles-title"><div class="wrap">
 <div class="section-head">
 <h2 id="tiles-title">Every part of your reading, one tap away</h2>
-<p>Your free reading is organised into these sections. Tap any one to read it.</p>
+<p>Your free reading is organised into these sections. Tap one for a taste from the sample reading.</p>
 </div>
 <div class="tiles">
-<div class="tile t-love"><span><img src="icon-love.png" alt="" width="28" height="28">Love</span></div>
-<div class="tile t-money"><span><img src="icon-money.png" alt="" width="28" height="28">Money</span></div>
-<div class="tile t-career"><span><img src="icon-career.png" alt="" width="28" height="28">Career</span></div>
-<div class="tile t-health"><span><img src="icon-health.png" alt="" width="28" height="28">Health and Energy</span></div>
-<div class="tile t-personality"><span><img src="icon-personality.png" alt="" width="28" height="28">Personality</span></div>
-<div class="tile t-life"><span><img src="icon-life.png" alt="" width="28" height="28">Life Path</span></div>
-<div class="tile t-hands"><span><img src="icon-hands.png" alt="" width="28" height="28">Both Hands</span></div>
+<button class="tile t-love" type="button" popovertarget="taste-love" aria-haspopup="dialog"><span><img src="icon-love.png" alt="" width="28" height="28">Love</span></button>
+<button class="tile t-money" type="button" popovertarget="taste-money" aria-haspopup="dialog"><span><img src="icon-money.png" alt="" width="28" height="28">Money</span></button>
+<button class="tile t-career" type="button" popovertarget="taste-career" aria-haspopup="dialog"><span><img src="icon-career.png" alt="" width="28" height="28">Career</span></button>
+<button class="tile t-health" type="button" popovertarget="taste-health" aria-haspopup="dialog"><span><img src="icon-health.png" alt="" width="28" height="28">Health and Energy</span></button>
+<button class="tile t-personality" type="button" popovertarget="taste-personality" aria-haspopup="dialog"><span><img src="icon-personality.png" alt="" width="28" height="28">Personality</span></button>
+<button class="tile t-life" type="button" popovertarget="taste-life" aria-haspopup="dialog"><span><img src="icon-life.png" alt="" width="28" height="28">Life Path</span></button>
+<button class="tile t-hands" type="button" popovertarget="taste-hands" aria-haspopup="dialog"><span><img src="icon-hands.png" alt="" width="28" height="28">Both Hands</span></button>
+</div>
+<div class="taste" id="taste-love" popover role="dialog" aria-labelledby="taste-love-title">
+<p class="tag">From the sample Air reading</p>
+<h3 id="taste-love-title">Love</h3>
+<p>The heart line curves up and ends under the index finger, with a small branch rising from it. In palmistry that's the mark of someone who loves with hope and loyalty, and who chooses a few deep bonds over many easy ones.</p>
+<p class="small">For entertainment and self-reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-love" popovertargetaction="hide">Close</button></div>
+</div>
+<div class="taste" id="taste-money" popover role="dialog" aria-labelledby="taste-money-title">
+<p class="tag">From the sample Air reading</p>
+<h3 id="taste-money-title">Money</h3>
+<p>A full Mount of Apollo with a small star on it is the classic palmistry sign that reward follows what you create and feel proud of, rather than what you force.</p>
+<p class="small">For entertainment and self-reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-money" popovertargetaction="hide">Close</button></div>
+</div>
+<div class="taste" id="taste-career" popover role="dialog" aria-labelledby="taste-career-title">
+<p class="tag">From the sample Air reading</p>
+<h3 id="taste-career-title">Career</h3>
+<p>The fate line starts faint and grows stronger as it climbs toward the middle finger. That's read as a path you build yourself, with your strongest work still ahead.</p>
+<p class="small">For entertainment and self-reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-career" popovertargetaction="hide">Close</button></div>
+</div>
+<div class="taste" id="taste-health" popover role="dialog" aria-labelledby="taste-health-title">
+<p class="tag">From the sample Air reading</p>
+<h3 id="taste-health-title">Health and Energy</h3>
+<p>A wide, sweeping life line with a sister line beside it is read as steady, renewable energy. This hand recharges best through new ideas, good conversation and a change of scene. It's about wellbeing only, never medical advice.</p>
+<p class="small">For entertainment and self-reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-health" popovertargetaction="hide">Close</button></div>
+</div>
+<div class="taste" id="taste-personality" popover role="dialog" aria-labelledby="taste-personality-title">
+<p class="tag">From the sample Air reading</p>
+<h3 id="taste-personality-title">Personality</h3>
+<p>A long, gently sloping head line marks someone who sees connections other people miss and enjoys turning them into something real.</p>
+<p class="small">For entertainment and self-reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-personality" popovertargetaction="hide">Close</button></div>
+</div>
+<div class="taste" id="taste-life" popover role="dialog" aria-labelledby="taste-life-title">
+<p class="tag">From the sample Air reading</p>
+<h3 id="taste-life-title">Life Path</h3>
+<p>Trust the ideas that keep coming back to you; they're your compass. This hand's lines describe a route you can change without losing the aim.</p>
+<p class="small">For entertainment and self-reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-life" popovertargetaction="hide">Close</button></div>
+</div>
+<div class="taste" id="taste-hands" popover role="dialog" aria-labelledby="taste-hands-title">
+<p class="tag">From the sample Air reading</p>
+<h3 id="taste-hands-title">Both Hands</h3>
+<p>The left hand, what you were born with, is dreamy and sensitive. The right hand, who you're becoming, adds structure, confidence and a clear sense of direction.</p>
+<p class="small">For entertainment and self-reflection.</p>
+<div class="taste-actions"><a class="btn btn-primary" href="#get" onclick="this.closest('[popover]').hidePopover()">Start my free reading</a><button class="btn btn-secondary" type="button" popovertarget="taste-hands" popovertargetaction="hide">Close</button></div>
 </div>
 </div></section>
 
@@ -75,30 +124,92 @@
 <h2 id="sample-title">A sample reading</h2>
 <p>This is the sample hand built into the app, so you can see a full reading before you take a photo.</p>
 </div>
+<div class="palmmap">
+<figure class="palmmap-art">
+<svg class="palm-svg" viewBox="0 0 1080 1260" role="img" aria-labelledby="palmmap-title palmmap-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="palmmap-title">Sample palm map</title>
+<desc id="palmmap-desc">An open palm with four traced lines: the heart line in coral, the head line in amber and the life line in ivory are clear; the fate line in grey is dashed because it is faint.</desc>
+<image href="palm-map.jpg" x="0" y="0" width="1080" height="1260"/>
+<g fill="none" stroke-linecap="round" transform="translate(-60 -40)">
+<path d="M912 878 C840 872 730 850 650 800 C610 775 580 745 556 708" stroke="#11272B" stroke-opacity=".45" stroke-width="13"/>
+<path d="M912 878 C840 872 730 850 650 800 C610 775 580 745 556 708" stroke="#D47A65" stroke-width="6"/>
+<path d="M392 832 C470 845 560 870 650 905 C730 937 790 970 830 1010" stroke="#11272B" stroke-opacity=".45" stroke-width="13"/>
+<path d="M392 832 C470 845 560 870 650 905 C730 937 790 970 830 1010" stroke="#E5B67C" stroke-width="6"/>
+<path d="M392 832 C345 885 330 960 345 1040 C360 1110 420 1165 505 1195" stroke="#11272B" stroke-opacity=".45" stroke-width="13"/>
+<path d="M392 832 C345 885 330 960 345 1040 C360 1110 420 1165 505 1195" stroke="#F3E8DA" stroke-width="6"/>
+<path d="M622 1195 C628 1080 632 960 636 860 C638 800 640 760 642 725" stroke="#11272B" stroke-opacity=".45" stroke-width="13"/>
+<path d="M622 1195 C628 1080 632 960 636 860 C638 800 640 760 642 725" stroke="#B9C6C2" stroke-width="6" stroke-dasharray="20 14"/>
+</g>
+<g font-family="Noto Sans, system-ui, sans-serif" font-size="30" font-weight="600">
+<g transform="translate(800 740)"><rect width="209" height="48" rx="24" fill="#11272B" fill-opacity=".85"/><circle cx="24" cy="24" r="8" fill="#D47A65"/><text x="40" y="34" fill="#F3E8DA">Heart line</text></g>
+<g transform="translate(700 1000)"><rect width="192" height="48" rx="24" fill="#11272B" fill-opacity=".85"/><circle cx="24" cy="24" r="8" fill="#E5B67C"/><text x="40" y="34" fill="#F3E8DA">Head line</text></g>
+<g transform="translate(120 1040)"><rect width="192" height="48" rx="24" fill="#11272B" fill-opacity=".85"/><circle cx="24" cy="24" r="8" fill="#F3E8DA"/><text x="40" y="34" fill="#F3E8DA">Life line</text></g>
+<g transform="translate(590 1120)"><rect width="324" height="48" rx="24" fill="#11272B" fill-opacity=".85"/><circle cx="24" cy="24" r="8" fill="#B9C6C2"/><text x="40" y="34" fill="#F3E8DA">Fate line (faint)</text></g>
+</g>
+</svg>
+</figure>
+<div class="palmmap-text">
+<span class="tag">Sample palm map</span>
+<h3>See your palm map</h3>
+<p>Palmbond traces each major line it can see on your own photo and marks how clearly it shows. On the sample hand, the heart, head and life lines are clear, and the fate line is faint.</p>
+<ul class="line-key">
+<li><i class="sw" style="--c:#D47A65"></i><strong>Heart line</strong> love and connection</li>
+<li><i class="sw" style="--c:#E5B67C"></i><strong>Head line</strong> how you think and decide</li>
+<li><i class="sw" style="--c:#F3E8DA"></i><strong>Life line</strong> energy and enthusiasm, never how long you live</li>
+<li><i class="sw dash" style="--c:#B9C6C2"></i><strong>Fate line</strong> path and purpose</li>
+</ul>
+<p class="small">Solid lines are clear, dashed lines are faint, and lines that aren't visible aren't drawn. Sample illustration; in the app, the map is drawn on your own photo.</p>
+</div>
+</div>
 <div class="sample">
-<div class="sample-col">
-<div class="signature">
+<fieldset class="sample-col sig-switch">
+<legend class="vh">Choose an element to see its Palm Signature</legend>
+<input class="vh" type="radio" name="element" id="el-air" value="air" checked>
+<input class="vh" type="radio" name="element" id="el-earth" value="earth">
+<input class="vh" type="radio" name="element" id="el-fire" value="fire">
+<input class="vh" type="radio" name="element" id="el-water" value="water">
+<div class="signature sig-air">
 <span class="tag">Sample Palm Signature</span>
 <div class="label">Your Palm Signature</div>
 <h3>Quiet Alchemist</h3>
 <div class="el">Element: Air</div>
-<ul>
-<li>Curious</li>
-<li>Warm hearted</li>
-<li>Self made</li>
-</ul>
+<ul><li>Curious</li><li>Warm hearted</li><li>Self made</li></ul>
 <blockquote>"You turn ideas into something real, and you do it your own way."</blockquote>
 </div>
-<div class="elements" aria-label="Palm Signature art for each element">
-<p class="small">Palm Signature art for each of the four elements.</p>
-<ul>
-<li><img src="signature-air.jpg" alt="Air: a figure above a misty valley under a bright, windy sky" width="640" height="800" loading="lazy"><span>Air</span></li>
-<li><img src="signature-earth.jpg" alt="Earth: a figure on a forest path with stone lanterns" width="640" height="800" loading="lazy"><span>Earth</span></li>
-<li><img src="signature-fire.jpg" alt="Fire: a figure in a city at sunset under red blossoms" width="640" height="800" loading="lazy"><span>Fire</span></li>
-<li><img src="signature-water.jpg" alt="Water: a figure by a river on a rainy night" width="640" height="800" loading="lazy"><span>Water</span></li>
-</ul>
+<div class="signature sig-earth">
+<span class="tag">Sample Palm Signature</span>
+<div class="label">Your Palm Signature</div>
+<h3>Steady Gardener</h3>
+<div class="el">Element: Earth</div>
+<ul><li>Grounded</li><li>Patient</li><li>Loyal</li></ul>
+<blockquote>"You build slowly and carefully, and what you build lasts."</blockquote>
+</div>
+<div class="signature sig-fire">
+<span class="tag">Sample Palm Signature</span>
+<div class="label">Your Palm Signature</div>
+<h3>Bright Pathfinder</h3>
+<div class="el">Element: Fire</div>
+<ul><li>Bold</li><li>Driven</li><li>Inspiring</li></ul>
+<blockquote>"You see a spark where others see nothing, and you follow it."</blockquote>
+</div>
+<div class="signature sig-water">
+<span class="tag">Sample Palm Signature</span>
+<div class="label">Your Palm Signature</div>
+<h3>Deep Listener</h3>
+<div class="el">Element: Water</div>
+<ul><li>Intuitive</li><li>Gentle</li><li>Imaginative</li></ul>
+<blockquote>"You notice what others miss, and people feel understood around you."</blockquote>
+</div>
+<div class="elements">
+<p class="small">Tap an element to see its Palm Signature. The sample reading beside it is for the Air hand.</p>
+<div class="el-picks">
+<label for="el-air"><img src="signature-air.jpg" alt="" width="640" height="800" loading="lazy"><span>Air</span></label>
+<label for="el-earth"><img src="signature-earth.jpg" alt="" width="640" height="800" loading="lazy"><span>Earth</span></label>
+<label for="el-fire"><img src="signature-fire.jpg" alt="" width="640" height="800" loading="lazy"><span>Fire</span></label>
+<label for="el-water"><img src="signature-water.jpg" alt="" width="640" height="800" loading="lazy"><span>Water</span></label>
 </div>
 </div>
+</fieldset>
 <div class="grid">
 <div class="card"><h3>Love</h3><p>The heart line curves up and ends under the index finger with a small branch rising from it. In palmistry that is the mark of someone who loves with hope and loyalty.</p></div>
 <div class="card"><h3>Career</h3><p>The fate line starts faint and grows stronger as it climbs toward the middle finger, read as a path you build yourself, with your strongest work still ahead.</p></div>

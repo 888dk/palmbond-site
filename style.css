@@ -83,7 +83,7 @@ section.alt{background:var(--surface-2)}
 /* One-tap tiles: tile-*.jpg with icon-*.png */
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s3)}
 @media (min-width:900px){.tiles{grid-template-columns:repeat(3,1fr)}}
-.tile{position:relative;aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);display:flex;align-items:flex-end;padding:var(--s3);background-size:cover;background-position:center}
+.tile{position:relative;aspect-ratio:4/3;width:100%;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;background-color:var(--deep-teal);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);display:flex;align-items:flex-end;padding:var(--s3);background-size:cover;background-position:center}
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,39,43,.88) 0%,rgba(17,39,43,0) 65%)}
 .tile span{position:relative;z-index:1;display:flex;align-items:center;gap:var(--s2);color:#F3E8DA;font:600 16px/1.2 var(--sans)}
 .tile img{width:28px;height:28px;flex:none}
@@ -114,7 +114,7 @@ section.alt{background:var(--surface-2)}
 /* Sample reading */
 .sample{display:grid;grid-template-columns:1fr;gap:var(--s4)}
 @media (min-width:900px){.sample{grid-template-columns:.9fr 1.1fr}}
-.signature{background:linear-gradient(180deg,rgba(12,36,38,0) 28%,rgba(12,36,38,.9) 48%,#0C2426 62%),url("signature-air.jpg") center top/100% auto no-repeat,#0C2426;padding-top:min(62%,340px)!important;color:#F3E8DA;border:1px solid rgba(185,198,194,.22);border-radius:var(--radius);padding:var(--s5)}
+.signature{background:linear-gradient(180deg,rgba(12,36,38,0) 28%,rgba(12,36,38,.9) 48%,#0C2426 62%),var(--art) center top/100% auto no-repeat,#0C2426;padding-top:min(62%,340px)!important;color:#F3E8DA;border:1px solid rgba(185,198,194,.22);border-radius:var(--radius);padding:var(--s5)}
 .signature .label{text-transform:uppercase;letter-spacing:.18em;font-size:13px;color:#B9C6C2;margin-bottom:var(--s2)}
 .signature h3{color:#F3E8DA;font-size:clamp(26px,3vw,32px);font-weight:500}
 .signature .el{color:#E5B67C;font-weight:600;margin-bottom:var(--s3)}
@@ -158,7 +158,44 @@ footer .links a{display:inline-flex;align-items:center;min-height:44px;padding-r
 /* Element art strip under the sample Palm Signature */
 .elements{margin-top:var(--s3)}
 .elements .small{margin-bottom:var(--s2)}
-.elements ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2)}
-.elements li{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
-.elements img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top}
-.elements span{position:absolute;left:0;right:0;bottom:0;padding:6px 8px;font-size:13px;font-weight:600;color:#F3E8DA;background:linear-gradient(0deg,rgba(17,39,43,.9),rgba(17,39,43,0))}
+
+/* Element switcher (v10). Works without JavaScript: radio buttons choose which card shows. */
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+fieldset.sig-switch{border:0;margin:0;padding:0;min-width:0}
+.sig-air{--art:url("signature-air.jpg")}.sig-earth{--art:url("signature-earth.jpg")}.sig-fire{--art:url("signature-fire.jpg")}.sig-water{--art:url("signature-water.jpg")}
+.sig-switch .signature{display:none}
+#el-air:checked~.sig-air,#el-earth:checked~.sig-earth,#el-fire:checked~.sig-fire,#el-water:checked~.sig-water{display:block}
+.el-picks{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2)}
+.el-picks label{position:relative;display:block;min-height:44px;border-radius:12px;overflow:hidden;border:2px solid var(--border);cursor:pointer;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.el-picks label:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.28)}
+.el-picks img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;opacity:.75;transition:opacity .18s ease}
+.el-picks label:hover img{opacity:1}
+.el-picks span{position:absolute;left:0;right:0;bottom:0;padding:6px 8px;font-size:13px;font-weight:600;color:#F3E8DA;background:linear-gradient(0deg,rgba(17,39,43,.92),rgba(17,39,43,0))}
+#el-air:checked~.elements label[for="el-air"],#el-earth:checked~.elements label[for="el-earth"],#el-fire:checked~.elements label[for="el-fire"],#el-water:checked~.elements label[for="el-water"]{border-color:var(--accent-line);box-shadow:0 0 0 1px var(--accent-line)}
+#el-air:checked~.elements label[for="el-air"] img,#el-earth:checked~.elements label[for="el-earth"] img,#el-fire:checked~.elements label[for="el-fire"] img,#el-water:checked~.elements label[for="el-water"] img{opacity:1}
+#el-air:focus-visible~.elements label[for="el-air"],#el-earth:focus-visible~.elements label[for="el-earth"],#el-fire:focus-visible~.elements label[for="el-fire"],#el-water:focus-visible~.elements label[for="el-water"]{outline:3px solid var(--focus);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.el-picks label:hover{transform:none}}
+
+/* Tappable tiles with a short taste of each section (v10). Uses the browser's built-in popover: closes with Esc or a tap outside, no script needed. */
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.3);border-color:var(--accent-line)}
+.tile:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.taste{display:none}
+.taste:popover-open{display:block;position:fixed;inset:0;margin:auto;height:fit-content;max-height:calc(100vh - 32px);overflow:auto;width:min(460px,calc(100vw - 32px));background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:var(--radius);padding:var(--s4);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.taste::backdrop{background:rgba(17,39,43,.7)}
+.taste .tag{margin-bottom:var(--s2)}
+.taste p{color:var(--text-2)}
+.taste-actions{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s3)}
+@media (prefers-reduced-motion:reduce){.tile:hover{transform:none}}
+
+/* Palm map in the sample reading (v11) */
+.palmmap{display:grid;grid-template-columns:1fr;gap:var(--s5);align-items:center;margin-bottom:var(--s6)}
+@media (min-width:900px){.palmmap{grid-template-columns:minmax(0,440px) 1fr}}
+.palmmap-art{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);background:#0C2426;max-width:440px;width:100%;justify-self:center}
+.palm-svg{display:block;width:100%;height:auto}
+.palmmap-text p{color:var(--text-2)}
+.line-key{list-style:none;padding:0;margin:0 0 var(--s3)}
+.line-key li{display:flex;align-items:center;gap:var(--s2);padding:6px 0;color:var(--text-2)}
+.line-key strong{color:var(--text);min-width:92px}
+.sw{position:relative;display:inline-block;width:40px;height:18px;border-radius:9px;background:#11272B;flex:none}
+.sw::after{content:"";position:absolute;left:8px;right:8px;top:7px;border-top:4px solid var(--c)}
+.sw.dash::after{border-top-style:dashed}
