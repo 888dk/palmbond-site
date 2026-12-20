@@ -10,10 +10,10 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=18">
 </head>
 <body class="page-light">
-<!-- Palmbond site v16 -->
+<!-- Palmbond site v18 -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html" aria-label="Palmbond home"><img src="logo-mark.png" alt="" width="34" height="34">Palmbond</a>
@@ -22,15 +22,16 @@
 <main id="main" class="wrap narrow legal">
 <h1>Privacy policy</h1>
 <p><strong>Effective date:</strong> December 19, 2026<br>
-<strong>Last updated:</strong> December 20, 2026 (added launch notifications)<br>
+<strong>Last updated:</strong> December 20, 2026 (added accounts and launch notifications)<br>
 <strong>Applies to:</strong> the Palmbond app for iPhone, iPad and Android, the Palmbond web app, and this website.</p>
 <p>Palmbond is made by Clayton Wilcox International LLC ("we", "us"). This policy explains what information Palmbond uses, why, who it goes to, and the choices you have. We wrote it in plain words on purpose.</p>
 
 <h2>The short version</h2>
 <ul>
 <li>Your palm photos are sent once to create your reading and are never stored by us.</li>
-<li>Your readings are saved only on your own device. You can delete them any time.</li>
-<li>There is no account. We do not show ads, sell your data, or track you across other apps and websites.</li>
+<li>You can try the sample reading without an account. Reading your own palms needs a free account, which holds your email address and what you've bought.</li>
+<li>Your readings are saved on your own device. Saving a copy to your account is off unless you turn it on. You can delete them, and your account, any time.</li>
+<li>We do not show ads, sell your data, or track you across other apps and websites.</li>
 <li>Purchases are handled by Apple or Google. We never see your card details.</li>
 <li>If you ask us to tell you when Palmbond launches, we use your email address only to send that notice.</li>
 </ul>
@@ -38,17 +39,22 @@
 <h2>Information Palmbond uses</h2>
 <table>
 <tr><th>What</th><th>Why</th><th>Where it goes</th><th>How long</th></tr>
+<tr><td>Account details: your email address, your sign-in method (email and password, Apple or Google), what you have bought, and counts of the readings you asked for</td><td>To sign you in, so your purchases and fair-use limits follow you on every device</td><td>Our sign-in and database provider, Supabase</td><td>Until you delete your account</td></tr>
 <tr><td>Palm photos you take or choose</td><td>To create your reading or a Palm Match</td><td>Our reading server, then our AI provider, Anthropic</td><td>Used for that one request. We do not save photos on our servers, and the app does not save them on your device.</td></tr>
-<tr><td>Your first name and dominant hand (optional)</td><td>To personalise your reading</td><td>Saved on your device. Sent with a reading request so the reading can use them.</td><td>Until you delete them or the app</td></tr>
-<tr><td>Readings, Ask Your Palm questions and answers</td><td>To show your readings, journal and what changed between scans</td><td>Saved on your device. When you ask a follow-up question or compare two readings, the reading text (never photos) is sent to our server and Anthropic for that request.</td><td>On your device until you delete them</td></tr>
-<tr><td>Reports you send with "Report a problem"</td><td>To review readings that felt wrong, upsetting or unsafe</td><td>Our support inbox, through email</td><td>Up to 12 months, then deleted</td></tr>
-<tr><td>Technical request data, such as IP address</td><td>To keep the service running and limit misuse</td><td>Our server, hosted by our cloud hosting provider</td><td>Rate-limit counters are kept in memory only. Photos and readings are never written to our logs.</td></tr>
-<tr><td>Purchase records</td><td>To unlock what you bought and restore it on a new device</td><td>Apple or Google, and our purchase service, RevenueCat</td><td>As long as needed to provide your purchases</td></tr>
+<tr><td>Your first name and dominant hand (optional)</td><td>To personalise your reading</td><td>Saved on your device, and with your account if you add them there. Sent with a reading request so the reading can use them.</td><td>Until you delete them or the app</td></tr>
+<tr><td>Readings, Ask Your Palm questions and answers</td><td>To show your readings, journal and what changed between scans</td><td>Saved on your device. If you turn on <strong>Back up my readings</strong>, the reading text is also saved to your account. When you ask a follow-up question or compare two readings, the reading text (never photos) is sent to our server and Anthropic for that request.</td><td>On your device until you delete them. Backed-up copies until you turn backup off or delete your account.</td></tr>
+<tr><td>Reports you send with "Report a problem"</td><td>To review readings that felt wrong, upsetting or unsafe</td><td>Our support inbox, with your account ID so we can follow up</td><td>Up to 12 months, then deleted</td></tr>
+<tr><td>Technical request data, such as IP address</td><td>To keep the service running and limit misuse</td><td>Our server, hosted by our cloud hosting provider</td><td>Request counts per account are kept for up to 8 days. Photos and readings are never written to our logs.</td></tr>
+<tr><td>Purchase records</td><td>To unlock what you bought and restore it on a new device</td><td>Apple or Google, and our purchase service, RevenueCat, linked to your account ID</td><td>As long as needed to provide your purchases</td></tr>
 </table>
 <p>Reports contain the reason you chose, any details you type and a short reference to the reading. Photos and the reading itself are never included.</p>
 
+<h2>Your account</h2>
+<p>You can try the sample hand and the learning guides without an account. Reading your own palms, Palm Match and Ask Your Palm need a free account, so your purchases and fair-use limits follow you on every device. You can sign up with an email address and password, or with Apple or Google. If you sign in with Apple, you can choose to hide your email, and we then see only a private relay address.</p>
+<p>We never store your password. Supabase keeps only a salted hash of it. To keep weak passwords out, the app checks a new password against known data breaches by sending only the first five characters of a scrambled code made from it to Have I Been Pwned, never the password itself.</p>
+
 <h2>Your palm photos and AI</h2>
-<p>Palmbond's readings are written by AI. When you ask for a reading or a Palm Match, the app sends your photo over an encrypted connection to our server, which passes it to Anthropic, our AI provider, to create the reading. Before your first scan the app asks for your consent and names the provider. If you decline, you can still use the learning library.</p>
+<p>Palmbond's readings are written by AI. When you ask for a reading or a Palm Match, the app prepares a fresh copy of your photo on your phone, which removes hidden details such as your location and camera model, and sends it over an encrypted connection to our server. The server checks that it is a real photo, removes any hidden details again, and passes it to Anthropic, our AI provider, to create the reading. We do not save your photos on our servers, in our database or in logs, and the app does not save them on your device. Before your first scan the app asks for your consent and names the provider. If you decline, you can still use the learning library.</p>
 <p>Under Anthropic's commercial terms, information sent through its API is not used to train its models. Anthropic may keep requests for a limited time under its own policies, for example to detect misuse. You can read <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
 <p>Only upload photos of your own hands, or of someone who has agreed. Please do not include faces. Palmbond does not use photos to identify anyone, and it does not create face or fingerprint data.</p>
 
@@ -61,7 +67,7 @@
 <p>Palmbond never asks for your location or contacts. You can change permissions any time in your device settings.</p>
 
 <h2 id="launch">Launch notifications</h2>
-<p>Until Palmbond is in the App Store and Google Play, you can ask us to email you when it launches. Signing up is optional: the sample reading and the free first reading never need an email address.</p>
+<p>Until Palmbond is in the App Store and Google Play, you can ask us to email you when it launches. Signing up for the launch notice is optional and separate from your Palmbond account.</p>
 <ul>
 <li><strong>What we collect:</strong> only the email address you give us.</li>
 <li><strong>What we use it for:</strong> one email to tell you Palmbond is available. We won't send you other marketing unless you separately agree to it, and we never sell or share your address for advertising.</li>
@@ -72,7 +78,7 @@
 </ul>
 
 <h2>Purchases</h2>
-<p>In the iPhone, iPad and Android apps, purchases are made through the App Store or Google Play. We use RevenueCat to check what you have bought; it receives an anonymous app ID and your purchase records from Apple or Google, never your name or card details. You can read <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>. If we offer purchases on the web, they will be handled by a payment provider named at checkout, and we will never see your full card number.</p>
+<p>In the iPhone, iPad and Android apps, purchases are made through the App Store or Google Play. We use RevenueCat to check what you have bought; it receives your account ID and your purchase records from Apple or Google, never your name or card details. You can read <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>. If we offer purchases on the web, they will be handled by a payment provider named at checkout, and we will never see your full card number.</p>
 
 <h2>What we don't do</h2>
 <ul>
@@ -83,22 +89,22 @@
 </ul>
 
 <h2>Who we share information with</h2>
-<p>Only the service providers named above, each for the purpose described: Anthropic (creating readings), our cloud hosting provider (running our server), RevenueCat with Apple and Google (purchases), and our email provider (delivering reports and launch notice requests to us). We may also share information if the law requires it, or as part of a sale or merger of the business, in which case this policy would continue to apply.</p>
+<p>Only the service providers named above, each for the purpose described: Supabase (accounts and database), Anthropic (creating readings), our cloud hosting provider (running our server), Apple and Google (sign-in if you choose them), RevenueCat with Apple and Google (purchases), and our email provider (delivering reports and launch notice requests to us). We may also share information if the law requires it, or as part of a sale or merger of the business, in which case this policy would continue to apply.</p>
 
 <h2>Deleting your data</h2>
 <ul>
-<li>Delete a single reading in the Journal.</li>
-<li>Tap <strong>Delete all my data</strong> in the Journal or in Settings to erase everything Palmbond stored on your device.</li>
-<li>Uninstalling the app also removes this data. On the web app, clearing your browser's site data does the same.</li>
-<li>Because we don't keep your photos or readings on our servers, there is nothing else to delete there. To ask about reports you sent, email <a href="mailto:claytonwilcox81@gmail.com">claytonwilcox81@gmail.com</a>.</li>
+<li><strong>Delete your account:</strong> in the app, open <strong>Settings</strong>, then <strong>Manage account</strong>, then <strong>Delete my account</strong>. This deletes your account, sign-in, backed-up readings and purchase records from our servers.</li>
+<li><strong>Without the app:</strong> email <a href="mailto:claytonwilcox81@gmail.com?subject=Delete%20my%20Palmbond%20account">claytonwilcox81@gmail.com</a> from the address on your account and ask us to delete it. See <a href="support.html#delete-account">how to ask</a>.</li>
+<li>Delete a single reading in the Journal, or tap <strong>Delete all my data</strong> in Settings to erase everything Palmbond stored on your device. Uninstalling the app also removes it.</li>
+<li>A subscription bought in the App Store or Google Play must be cancelled there.</li>
 </ul>
 <p>Step-by-step help is on the <a href="support.html#delete">Support page</a>.</p>
 
 <h2>Your rights</h2>
-<p>Depending on where you live, you may have the right to ask what personal information we hold about you, to correct it, to delete it, or to object to how we use it. Since Palmbond keeps your readings on your device, most of this is in your hands in the app. For anything else, email <a href="mailto:claytonwilcox81@gmail.com">claytonwilcox81@gmail.com</a> and we will answer within the time the law requires. You may also complain to your local data protection authority.</p>
+<p>Depending on where you live, you may have the right to ask what personal information we hold about you, to correct it, to delete it, or to object to how we use it. You can download, back up or delete most of your information yourself in the app. For anything else, email <a href="mailto:claytonwilcox81@gmail.com">claytonwilcox81@gmail.com</a> and we will answer within the time the law requires. You may also complain to your local data protection authority.</p>
 
 <h2>Security</h2>
-<p>Information sent between the app, our server and our providers is encrypted in transit. Our AI key is kept on our server and is never inside the app.</p>
+<p>Information sent between the app, our server and our providers is encrypted in transit. Your sign-in is kept in your phone's secure keychain or keystore, and each account can only ever see its own data. Our AI key is kept on our server and is never inside the app.</p>
 
 <h2>Children</h2>
 <p>Palmbond is for a general audience and is not directed at children under 13, or under 16 in the European Union and United Kingdom. We do not knowingly collect information from children. If you believe a child has sent us information, email us and we will delete it.</p>

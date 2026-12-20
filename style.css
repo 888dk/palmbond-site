@@ -1,4 +1,4 @@
-/* Palmbond site v16. Dark cinematic sections alternating with warm ivory; legal and support pages stay light. Brand Guidelines v3. */
+/* Palmbond site v18. Dark cinematic sections alternating with warm ivory; legal and support pages stay light. Brand Guidelines v3. */
 @font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:600;font-display:swap;src:url("cormorant-garamond-latin-600-italic.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:500;font-display:swap;src:url("noto-serif-display-latin-500-normal.woff2") format("woff2")}
 @font-face{font-family:"Noto Serif Display";font-style:normal;font-weight:600;font-display:swap;src:url("noto-serif-display-latin-600-normal.woff2") format("woff2")}
@@ -283,3 +283,24 @@ details.mount.m-r .tip{left:auto;right:0;transform:none}
 .notify-status.ok{color:var(--success)}
 .notify-status.err{color:#F3B4A6}
 @media (max-width:767px){.hero-art{max-height:44vh;background-position:center 58%}.hero .wordmark{font-size:44px}.hero .swoosh{margin-bottom:var(--s3)}.hero h1{font-size:34px}.hero .lead{font-size:16px}.hero .actions{margin-top:var(--s3)}}
+
+/* v17: account note under the hero */
+.hero .acct-note{color:#C9D3D0;margin-top:0}
+.legal h3,main.narrow h3{margin-top:var(--s4)}
+
+/* v18: responsive hero. The couple sits on the right of hero.jpg, so the art is anchored right and top, and its box is never taller than the
+   picture's own 16:9 shape (56.25vw). That keeps the art from scaling up and sliding the couple under the text on laptops.
+   1024px and up: art on the right, copy on the dark left. 768 to 1023px: the wide art stacks above the copy. Phones: the tall mobile art stacks above. */
+@media (min-width:1024px){
+  .hero{background:#11272B}
+  .hero-art{display:block;position:absolute;top:0;right:0;width:100%;height:min(100%,56.25vw);background:linear-gradient(90deg,rgba(17,39,43,.97) 0%,rgba(17,39,43,.86) 28%,rgba(17,39,43,.25) 50%,rgba(17,39,43,0) 70%),linear-gradient(0deg,#11272B 0%,rgba(17,39,43,0) 24%),url("hero.jpg") right top/cover no-repeat}
+  .hero .wrap{position:relative}
+  .hero-copy{max-width:min(540px,42vw)}
+  .hero h1{font-size:clamp(40px,4.6vw,62px)}
+}
+@media (min-width:768px) and (max-width:1023px){
+  .hero{background:#11272B}
+  .hero-art{display:block;width:100%;aspect-ratio:16/9;max-height:58vh;background:linear-gradient(0deg,#11272B 0%,rgba(17,39,43,0) 30%),url("hero.jpg") right top/cover no-repeat,#11272B}
+  .hero .wrap{min-height:0;padding-top:0;margin-top:calc(-1 * var(--s6));position:relative}
+  .hero-copy{max-width:640px}
+}
