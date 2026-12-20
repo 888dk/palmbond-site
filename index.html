@@ -10,11 +10,11 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=19">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body class="home">
-<!-- Palmbond site v18 -->
+<!-- Palmbond site v19 -->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html" aria-label="Palmbond home"><img src="logo-mark.png" alt="" width="34" height="34">Palmbond</a>
@@ -352,7 +352,7 @@
 <section class="block launch" id="get" aria-labelledby="get-title"><div class="wrap">
 <h2 id="get-title">Be the first to discover your Palm Signature.</h2>
 <p>Palmbond is coming soon. Get a notification when your free palm reading is available.</p>
-<form class="notify" id="notify" action="mailto:claytonwilcox81@gmail.com" method="post" enctype="text/plain" novalidate>
+<form class="notify" id="notify" action="mailto:hello@palmbond.app" method="post" enctype="text/plain" novalidate>
 <div class="notify-row">
 <label for="notify-email">Email address</label>
 <input id="notify-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="notify-help notify-status">
@@ -392,7 +392,7 @@ var f=document.getElementById("notify");if(!f)return;var em=document.getElementB
 f.addEventListener("submit",async function(e){e.preventDefault();if(busy)return;st.className="notify-status";
 var v=em.value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){st.textContent="Please enter a valid email address.";st.classList.add("err");em.setAttribute("aria-invalid","true");em.focus();return}
 em.removeAttribute("aria-invalid");
-if(!ENDPOINT){location.href="mailto:claytonwilcox81@gmail.com?subject="+encodeURIComponent("Notify me when Palmbond launches")+"&body="+encodeURIComponent("Please email me at "+v+" when Palmbond launches.");st.textContent="Your email app should open with a message to us. Send it and we'll let you know when Palmbond is available.";return}
+if(!ENDPOINT){location.href="mailto:hello@palmbond.app?subject="+encodeURIComponent("Notify me when Palmbond launches")+"&body="+encodeURIComponent("Please email me at "+v+" when Palmbond launches.");st.textContent="Your email app should open with a message to us. Send it and we'll let you know when Palmbond is available.";return}
 busy=true;btn.disabled=true;st.textContent="Saving...";
 try{var r=await fetch(ENDPOINT,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}});
 if(r.ok){st.textContent="You're on the list! We'll let you know when Palmbond is available.";st.classList.add("ok");f.reset()}else{throw new Error(r.status)}}
